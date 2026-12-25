@@ -7,7 +7,6 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.util.FastColor;
-import net.minecraft.util.Mth;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.entity.player.Inventory;
@@ -131,11 +130,7 @@ public class VisDynamoBlockEntity extends DynamoBlockEntity implements WandTarge
     protected void show() {
         Player player = feeder();
         if (running() && player != null) {
-            Vec3 ahead = player.getViewVector(1f);
-            Vec3 up = player.getUpVector(1f);
-            double sway = 0.1 + 0.05 * Mth.sin(player.getTicksUsingItem() / 10f);
-            Vec3 tip = player.getEyePosition().add(ahead.scale(0.5)).add(ahead.cross(up).scale(sway)).add(up.scale(-0.1));
-            Effects.service().drawingLine(level, Vec3.atCenterOf(worldPosition), tip, colour(), 2, true);
+            Effects.service().drawingLine(level, Vec3.atCenterOf(worldPosition), player, colour(), 2, true);
         }
     }
 

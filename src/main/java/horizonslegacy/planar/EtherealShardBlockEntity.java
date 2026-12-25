@@ -177,8 +177,7 @@ public class EtherealShardBlockEntity extends ShownBlockEntity implements WandTa
         }
         Drawing line = drawers.get(player.getUUID());
         if (line != null) {
-            Vec3 hand = player.getEyePosition().add(player.getLookAngle().scale(0.6)).add(0, -0.3, 0);
-            Effects.service().drawingLine(here, Vec3.atCenterOf(worldPosition), hand, line.colour(), LINE_LASTS, ticks - line.since() < LINE_GROWS);
+            Effects.service().drawingLine(here, Vec3.atCenterOf(worldPosition), player, line.colour(), LINE_LASTS, ticks - line.since() < LINE_GROWS);
         }
     }
 
