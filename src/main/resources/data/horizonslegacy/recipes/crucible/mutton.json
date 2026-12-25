@@ -1,0 +1,16 @@
+{
+  "type": "thaumiclegacy:crucible",
+  "research": "meatGrowth",
+  "catalyst": [
+    {
+      "item": "minecraft:mutton"
+    }
+  ],
+  "aspects": {
+    "victus": 3
+  },
+  "result": {
+    "item": "minecraft:mutton",
+    "count": 2
+  }
+}

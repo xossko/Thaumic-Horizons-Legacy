@@ -32,6 +32,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.FarmBlock;
 import net.minecraft.world.level.block.LayeredCauldronBlock;
+import net.minecraft.world.level.block.MangrovePropaguleBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.AABB;
@@ -301,6 +302,7 @@ public class CloudBlockEntity extends BlockEntity {
                 case 2 -> Blocks.PUMPKIN_STEM;
                 case 3 -> Blocks.CARROTS;
                 case 4 -> Blocks.POTATOES;
+                case 5 -> Blocks.BEETROOTS;
                 default -> Blocks.WHEAT;
             };
         } else if (state.is(Blocks.STONE) || state.is(Blocks.MYCELIUM)) {
@@ -314,7 +316,11 @@ public class CloudBlockEntity extends BlockEntity {
         }
         // mushrooms may stand in the light of a cloud: they only have to be on something solid
         if (plant != null && (plant == Blocks.BROWN_MUSHROOM || plant == Blocks.RED_MUSHROOM || plant.defaultBlockState().canSurvive(level, above))) {
-            level.setBlock(above, plant.defaultBlockState(), Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE);
+            BlockState planted = plant.defaultBlockState();
+            if (plant == Blocks.MANGROVE_PROPAGULE) {
+                planted = planted.setValue(MangrovePropaguleBlock.AGE, MangrovePropaguleBlock.MAX_AGE); // as set by hand: a younger one drops nothing
+            }
+            level.setBlock(above, planted, Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE);
         }
     }
 
@@ -329,9 +335,9 @@ public class CloudBlockEntity extends BlockEntity {
             return flowers[random.nextInt(flowers.length)];
         }
         if (which < 950) {
-            Block[] saplings = {Blocks.OAK_SAPLING, Blocks.SPRUCE_SAPLING, Blocks.BIRCH_SAPLING, Blocks.JUNGLE_SAPLING, Blocks.ACACIA_SAPLING, Blocks.DARK_OAK_SAPLING};
-            int kind = random.nextInt(100);
-            return kind < 10 ? legacy(LegacyIds.Blocks.GREATWOOD_SAPLING) : saplings[(kind - 10) / 15];
+            Block[] saplings = {Blocks.OAK_SAPLING, Blocks.SPRUCE_SAPLING, Blocks.BIRCH_SAPLING, Blocks.JUNGLE_SAPLING, Blocks.ACACIA_SAPLING, Blocks.DARK_OAK_SAPLING,
+                    Blocks.CHERRY_SAPLING, Blocks.MANGROVE_PROPAGULE};
+            return random.nextInt(10) == 0 ? legacy(LegacyIds.Blocks.GREATWOOD_SAPLING) : saplings[random.nextInt(saplings.length)];
         }
         return legacy(which < 975 ? LegacyIds.Blocks.SHIMMERLEAF : LegacyIds.Blocks.VISHROOM);
     }

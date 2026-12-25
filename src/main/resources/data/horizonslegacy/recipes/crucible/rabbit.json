@@ -1,0 +1,16 @@
+{
+  "type": "thaumiclegacy:crucible",
+  "research": "meatGrowth",
+  "catalyst": [
+    {
+      "item": "minecraft:rabbit"
+    }
+  ],
+  "aspects": {
+    "victus": 3
+  },
+  "result": {
+    "item": "minecraft:rabbit",
+    "count": 2
+  }
+}

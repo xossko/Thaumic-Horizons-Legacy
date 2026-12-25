@@ -102,6 +102,12 @@
           "recipes": [
             "horizonslegacy:crucible/pumpkin"
           ]
+        },
+        {
+          "type": "crucible",
+          "recipes": [
+            "horizonslegacy:crucible/beetroot"
+          ]
         }
       ]
     },
@@ -185,7 +191,9 @@
           "recipes": [
             "horizonslegacy:crucible/porkchop",
             "horizonslegacy:crucible/beef",
-            "horizonslegacy:crucible/chicken"
+            "horizonslegacy:crucible/chicken",
+            "horizonslegacy:crucible/mutton",
+            "horizonslegacy:crucible/rabbit"
           ]
         }
       ]
@@ -229,7 +237,9 @@
           "recipes": [
             "horizonslegacy:crucible/leather_from_beef",
             "horizonslegacy:crucible/leather_from_porkchop",
-            "horizonslegacy:crucible/leather_from_rotten_flesh"
+            "horizonslegacy:crucible/leather_from_rotten_flesh",
+            "horizonslegacy:crucible/leather_from_mutton",
+            "horizonslegacy:crucible/leather_from_rabbit"
           ]
         }
       ]

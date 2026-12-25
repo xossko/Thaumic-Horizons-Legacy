@@ -262,7 +262,7 @@ final class PlaneBuilder {
     }
 
     private void crop(RandomSource random, int x, int y, int z) {
-        switch (random.nextInt(10)) {
+        switch (random.nextInt(11)) {
             case 0 -> field(x, y, z, Blocks.CARROTS);
             case 1 -> field(x, y, z, Blocks.POTATOES);
             case 2 -> field(x, y, z, Blocks.WHEAT);
@@ -272,7 +272,8 @@ final class PlaneBuilder {
             case 6 -> mushroom(x, y, z, Blocks.RED_MUSHROOM);
             case 7 -> mushroom(x, y, z, Blocks.BROWN_MUSHROOM);
             case 8 -> set(x, y + 1, z, PlaneBlocks.SHIMMERLEAF);
-            default -> set(x, y + 1, z, PlaneBlocks.VISHROOM);
+            case 9 -> set(x, y + 1, z, PlaneBlocks.VISHROOM);
+            default -> field(x, y, z, Blocks.BEETROOTS);
         }
     }
 
@@ -288,8 +289,8 @@ final class PlaneBuilder {
 
     private void sapling(RandomSource random, int x, int y, int z) {
         int kind = random.nextInt(10);
-        if (kind < 6) {
-            set(x, y + 1, z, PlaneBlocks.sapling(kind));
+        if (kind < 6 || kind > 7) {
+            set(x, y + 1, z, PlaneBlocks.sapling(kind < 6 ? kind : kind - 2));
         } else if (kind == 6 && (traits.climate() == Climate.MAGICAL || traits.amount("praecantatio") > 10 || traits.amount("auram") > 5)
                 && random.nextInt(4) == 0) {
             set(x, y + 1, z, PlaneBlocks.SILVERWOOD);

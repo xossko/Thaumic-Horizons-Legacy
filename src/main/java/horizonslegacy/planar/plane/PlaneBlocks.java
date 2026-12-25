@@ -10,6 +10,7 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.MangrovePropaguleBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -51,7 +52,9 @@ final class PlaneBlocks {
             standing(LegacyIds.Blocks.CRYSTAL_ENTROPY)};
     private static final BlockState[] SAPLINGS = {Blocks.OAK_SAPLING.defaultBlockState(), Blocks.SPRUCE_SAPLING.defaultBlockState(),
             Blocks.BIRCH_SAPLING.defaultBlockState(), Blocks.JUNGLE_SAPLING.defaultBlockState(), Blocks.ACACIA_SAPLING.defaultBlockState(),
-            Blocks.DARK_OAK_SAPLING.defaultBlockState()};
+            Blocks.DARK_OAK_SAPLING.defaultBlockState(), Blocks.CHERRY_SAPLING.defaultBlockState(),
+            // as set by hand: a younger one drops nothing
+            Blocks.MANGROVE_PROPAGULE.defaultBlockState().setValue(MangrovePropaguleBlock.AGE, MangrovePropaguleBlock.MAX_AGE)};
     private static final BlockState[] FLOWERS = {Blocks.POPPY.defaultBlockState(), Blocks.BLUE_ORCHID.defaultBlockState(), Blocks.ALLIUM.defaultBlockState(),
             Blocks.AZURE_BLUET.defaultBlockState(), Blocks.RED_TULIP.defaultBlockState(), Blocks.ORANGE_TULIP.defaultBlockState(),
             Blocks.WHITE_TULIP.defaultBlockState(), Blocks.PINK_TULIP.defaultBlockState(), Blocks.OXEYE_DAISY.defaultBlockState()};
