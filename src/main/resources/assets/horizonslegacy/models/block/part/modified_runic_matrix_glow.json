@@ -1,0 +1,77 @@
+{
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "texture": "thaumiclegacy:models/infuser",
+    "particle": "thaumiclegacy:block/arcane_stone"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            12,
+            16,
+            8,
+            12
+          ],
+          "texture": "#texture"
+        },
+        "west": {
+          "uv": [
+            4,
+            16,
+            0,
+            12
+          ],
+          "texture": "#texture"
+        },
+        "down": {
+          "uv": [
+            4,
+            8,
+            8,
+            12
+          ],
+          "texture": "#texture"
+        },
+        "up": {
+          "uv": [
+            8,
+            12,
+            12,
+            8
+          ],
+          "texture": "#texture"
+        },
+        "north": {
+          "uv": [
+            8,
+            16,
+            4,
+            12
+          ],
+          "texture": "#texture"
+        },
+        "south": {
+          "uv": [
+            16,
+            16,
+            12,
+            12
+          ],
+          "texture": "#texture"
+        }
+      }
+    }
+  ]
+}

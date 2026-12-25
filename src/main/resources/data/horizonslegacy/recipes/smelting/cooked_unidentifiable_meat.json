@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "horizonslegacy:unidentifiable_meat"
+  },
+  "result": "horizonslegacy:cooked_unidentifiable_meat",
+  "experience": 1.0,
+  "cookingtime": 200
+}

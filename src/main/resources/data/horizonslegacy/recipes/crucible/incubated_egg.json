@@ -1,0 +1,17 @@
+{
+  "type": "thaumiclegacy:crucible",
+  "research": "alchIncubation",
+  "catalyst": [
+    {
+      "tag": "forge:eggs"
+    }
+  ],
+  "aspects": {
+    "ignis": 2,
+    "victus": 2
+  },
+  "result": {
+    "item": "horizonslegacy:incubated_egg",
+    "count": 1
+  }
+}

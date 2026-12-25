@@ -1,0 +1,39 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "mirrorAmulet",
+  "central": [
+    {
+      "item": "thaumiclegacy:primordial_pearl"
+    }
+  ],
+  "components": [
+    {
+      "item": "thaumiclegacy:bauble_amulet"
+    },
+    {
+      "item": "minecraft:map"
+    },
+    {
+      "item": "thaumiclegacy:magic_mirror"
+    }
+  ],
+  "aspects": [
+    [
+      "mortuus",
+      16
+    ],
+    [
+      "perditio",
+      32
+    ],
+    [
+      "vacuos",
+      32
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "item": "horizonslegacy:mirrored_amulet",
+    "count": 1
+  }
+}

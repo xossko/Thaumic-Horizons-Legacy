@@ -1,0 +1,7 @@
+{
+  "parent": "thaumiclegacy:item/flat",
+  "textures": {
+    "layer0": "thaumiclegacy:item/focus_whatever_orn",
+    "layer1": "horizonslegacy:item/focus_animation"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "thaumiclegacy:crucible",
+  "research": "meatGrowth",
+  "catalyst": [
+    {
+      "item": "minecraft:porkchop"
+    }
+  ],
+  "aspects": {
+    "victus": 3
+  },
+  "result": {
+    "item": "minecraft:porkchop",
+    "count": 2
+  }
+}

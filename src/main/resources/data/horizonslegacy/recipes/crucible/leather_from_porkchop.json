@@ -1,0 +1,17 @@
+{
+  "type": "thaumiclegacy:crucible",
+  "research": "fleshLeather",
+  "catalyst": [
+    {
+      "item": "minecraft:porkchop"
+    }
+  ],
+  "aspects": {
+    "fabrico": 1,
+    "pannus": 1
+  },
+  "result": {
+    "item": "minecraft:leather",
+    "count": 1
+  }
+}

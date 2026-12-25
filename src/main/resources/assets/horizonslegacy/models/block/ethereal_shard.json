@@ -1,0 +1,13 @@
+{
+  "loader": "forge:obj",
+  "model": "horizonslegacy:models/block/ethereal_shard.obj",
+  "mtl_override": "horizonslegacy:models/block/plain.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "texture": "thaumiclegacy:models/crystal",
+    "particle": "thaumiclegacy:models/crystal"
+  },
+  "parent": "horizonslegacy:block/machine"
+}

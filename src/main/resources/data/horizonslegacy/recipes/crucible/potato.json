@@ -1,0 +1,18 @@
+{
+  "type": "thaumiclegacy:crucible",
+  "research": "alcheponics",
+  "catalyst": [
+    {
+      "item": "minecraft:potato"
+    }
+  ],
+  "aspects": {
+    "lux": 2,
+    "terra": 2,
+    "aqua": 2
+  },
+  "result": {
+    "item": "minecraft:potato",
+    "count": 2
+  }
+}

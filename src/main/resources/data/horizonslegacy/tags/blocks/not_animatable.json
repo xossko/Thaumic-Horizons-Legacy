@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:budding_amethyst",
+    "minecraft:reinforced_deepslate",
+    {
+      "id": "#forge:relocation_not_supported",
+      "required": false
+    },
+    {
+      "id": "#c:relocation_not_supported",
+      "required": false
+    }
+  ]
+}

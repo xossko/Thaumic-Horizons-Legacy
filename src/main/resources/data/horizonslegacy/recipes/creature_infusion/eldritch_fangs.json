@@ -1,0 +1,40 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "eldritchFangs",
+  "components": [
+    {
+      "tag": "thaumiclegacy:void_metal"
+    },
+    {
+      "item": "thaumiclegacy:vishroom"
+    },
+    {
+      "tag": "thaumiclegacy:void_metal"
+    },
+    {
+      "item": "thaumiclegacy:vishroom"
+    }
+  ],
+  "aspects": [
+    [
+      "alienis",
+      8
+    ],
+    [
+      "telum",
+      16
+    ],
+    [
+      "metallum",
+      16
+    ],
+    [
+      "venenum",
+      32
+    ]
+  ],
+  "instability": 8,
+  "result": {
+    "trait": "eldritch_fangs"
+  }
+}

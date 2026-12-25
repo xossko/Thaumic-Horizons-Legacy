@@ -1,0 +1,15 @@
+{
+  "parent": "horizonslegacy:block/machine",
+  "loader": "forge:composite",
+  "textures": {
+    "particle": "minecraft:block/iron_block"
+  },
+  "children": {
+    "box": {
+      "parent": "horizonslegacy:block/soul_sieve"
+    },
+    "grid": {
+      "parent": "horizonslegacy:block/part/soul_sieve_grid"
+    }
+  }
+}

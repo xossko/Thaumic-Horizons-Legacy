@@ -1,0 +1,418 @@
+{
+  "parent": "horizonslegacy:item/modelled",
+  "loader": "forge:composite",
+  "textures": {
+    "particle": "horizonslegacy:models/syringe"
+  },
+  "children": {
+    "metal": {
+      "render_type": "minecraft:cutout",
+      "textures": {
+        "texture": "horizonslegacy:models/syringe",
+        "particle": "horizonslegacy:models/syringe"
+      },
+      "elements": [
+        {
+          "from": [
+            6,
+            8,
+            -6
+          ],
+          "to": [
+            8,
+            10,
+            2
+          ],
+          "faces": {
+            "south": {
+              "uv": [
+                7.75,
+                1,
+                7.5,
+                0.5
+              ],
+              "texture": "#texture"
+            },
+            "north": {
+              "uv": [
+                6.5,
+                1,
+                6.25,
+                0.5
+              ],
+              "texture": "#texture"
+            },
+            "down": {
+              "uv": [
+                7.5,
+                0.5,
+                6.5,
+                0
+              ],
+              "texture": "#texture",
+              "rotation": 90
+            },
+            "up": {
+              "uv": [
+                7.5,
+                0.5,
+                8.5,
+                0
+              ],
+              "texture": "#texture",
+              "rotation": 90
+            },
+            "east": {
+              "uv": [
+                7.5,
+                1,
+                6.5,
+                0.5
+              ],
+              "texture": "#texture"
+            },
+            "west": {
+              "uv": [
+                8.75,
+                1,
+                7.75,
+                0.5
+              ],
+              "texture": "#texture"
+            }
+          }
+        },
+        {
+          "from": [
+            6,
+            8,
+            20
+          ],
+          "to": [
+            8,
+            10,
+            22
+          ],
+          "faces": {
+            "south": {
+              "uv": [
+                0.75,
+                5,
+                0.5,
+                4.5
+              ],
+              "texture": "#texture"
+            },
+            "north": {
+              "uv": [
+                0.25,
+                5,
+                0,
+                4.5
+              ],
+              "texture": "#texture"
+            },
+            "down": {
+              "uv": [
+                0.5,
+                4.5,
+                0.25,
+                4
+              ],
+              "texture": "#texture",
+              "rotation": 90
+            },
+            "up": {
+              "uv": [
+                0.5,
+                4.5,
+                0.75,
+                4
+              ],
+              "texture": "#texture",
+              "rotation": 90
+            },
+            "east": {
+              "uv": [
+                0.5,
+                5,
+                0.25,
+                4.5
+              ],
+              "texture": "#texture"
+            },
+            "west": {
+              "uv": [
+                1,
+                5,
+                0.75,
+                4.5
+              ],
+              "texture": "#texture"
+            }
+          }
+        },
+        {
+          "from": [
+            4,
+            6,
+            22
+          ],
+          "to": [
+            10,
+            12,
+            24
+          ],
+          "faces": {
+            "south": {
+              "uv": [
+                1.75,
+                9,
+                1,
+                7.5
+              ],
+              "texture": "#texture"
+            },
+            "north": {
+              "uv": [
+                0.75,
+                9,
+                0,
+                7.5
+              ],
+              "texture": "#texture"
+            },
+            "down": {
+              "uv": [
+                1,
+                7.5,
+                0.75,
+                6
+              ],
+              "texture": "#texture",
+              "rotation": 90
+            },
+            "up": {
+              "uv": [
+                1,
+                7.5,
+                1.25,
+                6
+              ],
+              "texture": "#texture",
+              "rotation": 90
+            },
+            "east": {
+              "uv": [
+                1,
+                9,
+                0.75,
+                7.5
+              ],
+              "texture": "#texture"
+            },
+            "west": {
+              "uv": [
+                2,
+                9,
+                1.75,
+                7.5
+              ],
+              "texture": "#texture"
+            }
+          }
+        }
+      ]
+    },
+    "glass": {
+      "render_type": "minecraft:translucent",
+      "textures": {
+        "texture": "horizonslegacy:models/syringe",
+        "particle": "horizonslegacy:models/syringe"
+      },
+      "elements": [
+        {
+          "from": [
+            4,
+            6,
+            2
+          ],
+          "to": [
+            10,
+            12,
+            20
+          ],
+          "faces": {
+            "south": {
+              "uv": [
+                3.75,
+                3,
+                3,
+                1.5
+              ],
+              "texture": "#texture",
+              "tintindex": 0,
+              "forge_data": {
+                "color": "BFFFFFFF"
+              }
+            },
+            "north": {
+              "uv": [
+                0.75,
+                3,
+                0,
+                1.5
+              ],
+              "texture": "#texture",
+              "tintindex": 0,
+              "forge_data": {
+                "color": "BFFFFFFF"
+              }
+            },
+            "down": {
+              "uv": [
+                3,
+                1.5,
+                0.75,
+                0
+              ],
+              "texture": "#texture",
+              "rotation": 90,
+              "tintindex": 0,
+              "forge_data": {
+                "color": "BFFFFFFF"
+              }
+            },
+            "up": {
+              "uv": [
+                3,
+                1.5,
+                5.25,
+                0
+              ],
+              "texture": "#texture",
+              "rotation": 90,
+              "tintindex": 0,
+              "forge_data": {
+                "color": "BFFFFFFF"
+              }
+            },
+            "east": {
+              "uv": [
+                3,
+                3,
+                0.75,
+                1.5
+              ],
+              "texture": "#texture",
+              "tintindex": 0,
+              "forge_data": {
+                "color": "BFFFFFFF"
+              }
+            },
+            "west": {
+              "uv": [
+                6,
+                3,
+                3.75,
+                1.5
+              ],
+              "texture": "#texture",
+              "tintindex": 0,
+              "forge_data": {
+                "color": "BFFFFFFF"
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        107.475,
+        16.715,
+        -137.587
+      ],
+      "translation": [
+        -0.905,
+        3.948,
+        3.168
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        129.906,
+        -20.324,
+        157.446
+      ],
+      "translation": [
+        -0.799,
+        2.555,
+        2.543
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -0.0,
+        90.0,
+        -0.0
+      ],
+      "translation": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        107.475,
+        16.715,
+        -137.587
+      ],
+      "translation": [
+        -0.905,
+        3.948,
+        3.168
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        129.906,
+        -20.324,
+        157.446
+      ],
+      "translation": [
+        -0.799,
+        2.555,
+        2.543
+      ],
+      "scale": [
+        0.375,
+        0.375,
+        0.375
+      ]
+    }
+  }
+}

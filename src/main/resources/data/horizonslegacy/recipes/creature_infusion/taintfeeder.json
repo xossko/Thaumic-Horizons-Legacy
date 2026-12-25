@@ -1,0 +1,43 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "pigInfusion",
+  "subject": {
+    "entity": "minecraft:pig"
+  },
+  "components": [
+    {
+      "item": "thaumiclegacy:ethereal_bloom"
+    },
+    {
+      "item": "thaumiclegacy:silverwood_log"
+    },
+    {
+      "item": "thaumiclegacy:void_jar"
+    },
+    {
+      "item": "thaumiclegacy:silverwood_log"
+    }
+  ],
+  "aspects": [
+    [
+      "vitium",
+      6
+    ],
+    [
+      "sano",
+      8
+    ],
+    [
+      "herba",
+      8
+    ],
+    [
+      "fames",
+      16
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "entity": "horizonslegacy:taintfeeder"
+  }
+}

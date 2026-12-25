@@ -1,0 +1,12 @@
+{
+  "values": [
+    "#minecraft:logs",
+    "#minecraft:planks",
+    "minecraft:melon",
+    "minecraft:pumpkin",
+    "minecraft:carved_pumpkin",
+    "minecraft:jack_o_lantern",
+    "minecraft:bookshelf",
+    "minecraft:crafting_table"
+  ]
+}

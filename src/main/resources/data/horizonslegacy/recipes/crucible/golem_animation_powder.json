@@ -1,0 +1,18 @@
+{
+  "type": "thaumiclegacy:crucible",
+  "research": "golemPowder",
+  "catalyst": [
+    {
+      "tag": "thaumiclegacy:salis_mundus"
+    }
+  ],
+  "aspects": {
+    "humanus": 4,
+    "spiritus": 4,
+    "motus": 4
+  },
+  "result": {
+    "item": "horizonslegacy:golem_animation_powder",
+    "count": 1
+  }
+}

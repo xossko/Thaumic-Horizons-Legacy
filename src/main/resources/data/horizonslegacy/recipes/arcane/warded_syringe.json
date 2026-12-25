@@ -1,0 +1,28 @@
+{
+  "type": "thaumiclegacy:arcane",
+  "research": "essentiaInjection",
+  "aspects": {
+    "aqua": 1,
+    "ordo": 1
+  },
+  "recipe": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "P",
+      "N"
+    ],
+    "key": {
+      "P": {
+        "item": "thaumiclegacy:phial"
+      },
+      "N": {
+        "tag": "forge:nuggets/iron"
+      }
+    },
+    "result": {
+      "item": "horizonslegacy:warded_syringe",
+      "count": 1
+    }
+  }
+}

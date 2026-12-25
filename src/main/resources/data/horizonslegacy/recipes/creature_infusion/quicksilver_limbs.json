@@ -1,0 +1,37 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "infusionVat",
+  "components": [
+    {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:potion",
+      "nbt": {
+        "Potion": "minecraft:strong_swiftness"
+      }
+    },
+    {
+      "tag": "thaumiclegacy:quicksilver"
+    },
+    {
+      "tag": "thaumiclegacy:quicksilver"
+    }
+  ],
+  "aspects": [
+    [
+      "motus",
+      16
+    ],
+    [
+      "machina",
+      8
+    ],
+    [
+      "volatus",
+      4
+    ]
+  ],
+  "instability": 3,
+  "result": {
+    "trait": "quicksilver_limbs"
+  }
+}

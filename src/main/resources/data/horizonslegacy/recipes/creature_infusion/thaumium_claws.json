@@ -1,0 +1,30 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "infusionVat",
+  "components": [
+    {
+      "item": "thaumiclegacy:thaumium_sword"
+    },
+    {
+      "item": "thaumiclegacy:thaumium_sword"
+    }
+  ],
+  "aspects": [
+    [
+      "telum",
+      12
+    ],
+    [
+      "metallum",
+      8
+    ],
+    [
+      "praecantatio",
+      8
+    ]
+  ],
+  "instability": 3,
+  "result": {
+    "trait": "thaumium_claws"
+  }
+}

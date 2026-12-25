@@ -1,0 +1,43 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "runicCreature",
+  "components": [
+    {
+      "tag": "forge:gems/diamond"
+    },
+    {
+      "tag": "thaumiclegacy:amber"
+    },
+    {
+      "item": "thaumiclegacy:enchanted_fabric"
+    },
+    {
+      "tag": "thaumiclegacy:nitor"
+    },
+    {
+      "tag": "thaumiclegacy:scribing_tools"
+    }
+  ],
+  "aspects": [
+    [
+      "tutamen",
+      16
+    ],
+    [
+      "praecantatio",
+      32
+    ],
+    [
+      "potentia",
+      16
+    ],
+    [
+      "corpus",
+      8
+    ]
+  ],
+  "instability": 7,
+  "result": {
+    "trait": "runic_hide"
+  }
+}

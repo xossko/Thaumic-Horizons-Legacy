@@ -1,0 +1,38 @@
+{
+  "loader": "forge:obj",
+  "model": "thaumiclegacy:textures/models/node_stabilizer.obj",
+  "mtl_override": "horizonslegacy:models/block/plain.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "texture": "thaumiclegacy:models/node_converter_over",
+    "particle": "thaumiclegacy:models/node_converter_over"
+  },
+  "transform": {
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    ]
+  },
+  "visibility": {
+    "lock": true,
+    "piston": false
+  }
+}

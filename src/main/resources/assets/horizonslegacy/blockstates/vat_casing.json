@@ -1,0 +1,58 @@
+{
+  "variants": {
+    "half=bottom,spot=center": {
+      "model": "horizonslegacy:block/vat/base_center"
+    },
+    "half=top,spot=center": {
+      "model": "horizonslegacy:block/vat/lid_center"
+    },
+    "half=bottom,spot=north": {
+      "model": "horizonslegacy:block/vat/base_north"
+    },
+    "half=top,spot=north": {
+      "model": "horizonslegacy:block/vat/lid_north"
+    },
+    "half=bottom,spot=north_east": {
+      "model": "horizonslegacy:block/vat/base_north_east"
+    },
+    "half=top,spot=north_east": {
+      "model": "horizonslegacy:block/vat/lid_north_east"
+    },
+    "half=bottom,spot=east": {
+      "model": "horizonslegacy:block/vat/base_east"
+    },
+    "half=top,spot=east": {
+      "model": "horizonslegacy:block/vat/lid_east"
+    },
+    "half=bottom,spot=south_east": {
+      "model": "horizonslegacy:block/vat/base_south_east"
+    },
+    "half=top,spot=south_east": {
+      "model": "horizonslegacy:block/vat/lid_south_east"
+    },
+    "half=bottom,spot=south": {
+      "model": "horizonslegacy:block/vat/base_south"
+    },
+    "half=top,spot=south": {
+      "model": "horizonslegacy:block/vat/lid_south"
+    },
+    "half=bottom,spot=south_west": {
+      "model": "horizonslegacy:block/vat/base_south_west"
+    },
+    "half=top,spot=south_west": {
+      "model": "horizonslegacy:block/vat/lid_south_west"
+    },
+    "half=bottom,spot=west": {
+      "model": "horizonslegacy:block/vat/base_west"
+    },
+    "half=top,spot=west": {
+      "model": "horizonslegacy:block/vat/lid_west"
+    },
+    "half=bottom,spot=north_west": {
+      "model": "horizonslegacy:block/vat/base_north_west"
+    },
+    "half=top,spot=north_west": {
+      "model": "horizonslegacy:block/vat/lid_north_west"
+    }
+  }
+}

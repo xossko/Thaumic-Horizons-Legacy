@@ -1,0 +1,46 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "lensAir",
+  "central": [
+    {
+      "tag": "forge:glass_panes/colorless"
+    }
+  ],
+  "components": [
+    {
+      "tag": "forge:bones"
+    },
+    {
+      "item": "thaumiclegacy:shard_air"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "item": "thaumiclegacy:shard_air"
+    }
+  ],
+  "aspects": [
+    [
+      "sensus",
+      18
+    ],
+    [
+      "auram",
+      4
+    ],
+    [
+      "victus",
+      12
+    ],
+    [
+      "exanimis",
+      12
+    ]
+  ],
+  "instability": 1,
+  "result": {
+    "item": "horizonslegacy:kirlian_lens",
+    "count": 1
+  }
+}

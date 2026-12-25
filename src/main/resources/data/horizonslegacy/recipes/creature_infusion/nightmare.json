@@ -1,0 +1,45 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "nightmareInfusion",
+  "subject": {
+    "entity": "horizonslegacy:endersteed"
+  },
+  "components": [
+    {
+      "tag": "forge:nether_stars"
+    },
+    {
+      "tag": "forge:obsidian"
+    },
+    {
+      "item": "thaumiclegacy:shard_fire"
+    },
+    {
+      "item": "thaumiclegacy:levitator"
+    },
+    {
+      "item": "thaumiclegacy:shard_fire"
+    },
+    {
+      "tag": "forge:obsidian"
+    }
+  ],
+  "aspects": [
+    [
+      "ignis",
+      32
+    ],
+    [
+      "iter",
+      16
+    ],
+    [
+      "vacuos",
+      16
+    ]
+  ],
+  "instability": 8,
+  "result": {
+    "entity": "horizonslegacy:nightmare"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "type": "horizonslegacy:self_infusion",
+  "research": "synthSkin",
+  "components": [
+    {
+      "tag": "minecraft:leaves"
+    },
+    {
+      "tag": "minecraft:saplings"
+    },
+    {
+      "tag": "minecraft:small_flowers"
+    },
+    {
+      "item": "minecraft:vine"
+    }
+  ],
+  "aspects": [
+    [
+      "herba",
+      32
+    ],
+    [
+      "fames",
+      32
+    ],
+    [
+      "lux",
+      32
+    ],
+    [
+      "humanus",
+      16
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "trait": "synthskin"
+  }
+}

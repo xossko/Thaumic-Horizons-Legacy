@@ -1,0 +1,48 @@
+{
+  "type": "horizonslegacy:self_infusion",
+  "research": "spiderClimb",
+  "components": [
+    {
+      "item": "minecraft:cobweb"
+    },
+    {
+      "item": "thaumiclegacy:enchanted_fabric"
+    },
+    {
+      "item": "minecraft:cobweb"
+    },
+    {
+      "item": "minecraft:ladder"
+    },
+    {
+      "item": "minecraft:cobweb"
+    },
+    {
+      "item": "thaumiclegacy:enchanted_fabric"
+    },
+    {
+      "item": "minecraft:cobweb"
+    },
+    {
+      "item": "minecraft:ladder"
+    }
+  ],
+  "aspects": [
+    [
+      "bestia",
+      32
+    ],
+    [
+      "motus",
+      48
+    ],
+    [
+      "limus",
+      32
+    ]
+  ],
+  "instability": 8,
+  "result": {
+    "trait": "spider_climb"
+  }
+}

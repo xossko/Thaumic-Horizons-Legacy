@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "horizonslegacy:planar_vortex",
+    "horizonslegacy:planar_portal",
+    "horizonslegacy:planar_boundary",
+    "horizonslegacy:evanescent",
+    "horizonslegacy:cloud",
+    "horizonslegacy:plasma_cloud",
+    "horizonslegacy:thundercloud",
+    "horizonslegacy:acid_cloud",
+    "horizonslegacy:alloy_cloud",
+    "horizonslegacy:tumorous_cloud",
+    "horizonslegacy:vis_cloud",
+    "horizonslegacy:glyph_cloud",
+    "horizonslegacy:spore_cloud",
+    "horizonslegacy:animus_cloud"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "catInfusion",
+  "subject": {
+    "tag": "horizonslegacy:infusion/cats"
+  },
+  "components": [
+    {
+      "item": "thaumiclegacy:shard_balanced"
+    },
+    {
+      "item": "minecraft:black_wool"
+    },
+    {
+      "item": "thaumiclegacy:shard_balanced"
+    },
+    {
+      "tag": "forge:nuggets/gold"
+    }
+  ],
+  "aspects": [
+    [
+      "vinculum",
+      8
+    ],
+    [
+      "auram",
+      4
+    ],
+    [
+      "potentia",
+      16
+    ]
+  ],
+  "instability": 4,
+  "result": {
+    "entity": "horizonslegacy:familiar"
+  }
+}

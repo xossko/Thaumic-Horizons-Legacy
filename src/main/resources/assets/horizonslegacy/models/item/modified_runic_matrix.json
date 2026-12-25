@@ -1,0 +1,11 @@
+{
+  "parent": "horizonslegacy:block/modified_runic_matrix",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "horizonslegacy:item/vat"
+    }
+  ]
+}

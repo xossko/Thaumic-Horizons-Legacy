@@ -1,0 +1,15 @@
+{
+  "parent": "horizonslegacy:block/machine",
+  "loader": "forge:composite",
+  "textures": {
+    "particle": "minecraft:block/iron_block"
+  },
+  "children": {
+    "claws": {
+      "parent": "horizonslegacy:block/recombinator"
+    },
+    "pearl": {
+      "parent": "horizonslegacy:block/part/recombinator_pearl"
+    }
+  }
+}

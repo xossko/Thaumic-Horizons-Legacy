@@ -1,0 +1,15 @@
+{
+  "parent": "horizonslegacy:block/machine",
+  "loader": "forge:composite",
+  "textures": {
+    "particle": "horizonslegacy:block/jar_side"
+  },
+  "children": {
+    "frame": {
+      "parent": "horizonslegacy:block/part/inspiratron_frame"
+    },
+    "glass": {
+      "parent": "horizonslegacy:block/part/inspiratron_glass"
+    }
+  }
+}

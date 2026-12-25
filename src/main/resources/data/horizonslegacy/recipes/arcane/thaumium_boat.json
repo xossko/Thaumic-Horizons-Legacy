@@ -1,0 +1,34 @@
+{
+  "type": "thaumiclegacy:arcane",
+  "research": "thaumiumBoat",
+  "aspects": {
+    "ignis": 10,
+    "aqua": 10,
+    "ordo": 10,
+    "terra": 10
+  },
+  "recipe": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "STS",
+      "TBT",
+      "STS"
+    ],
+    "key": {
+      "S": {
+        "item": "thaumiclegacy:shard_water"
+      },
+      "T": {
+        "tag": "thaumiclegacy:thaumium"
+      },
+      "B": {
+        "item": "horizonslegacy:greatwood_boat"
+      }
+    },
+    "result": {
+      "item": "horizonslegacy:thaumium_boat",
+      "count": 1
+    }
+  }
+}

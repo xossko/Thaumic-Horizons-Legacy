@@ -1,0 +1,42 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "lensEarth",
+  "central": [
+    {
+      "tag": "forge:glass_panes/colorless"
+    }
+  ],
+  "components": [
+    {
+      "tag": "forge:dusts/glowstone"
+    },
+    {
+      "item": "thaumiclegacy:shard_earth"
+    },
+    {
+      "item": "minecraft:ender_eye"
+    },
+    {
+      "item": "thaumiclegacy:shard_earth"
+    }
+  ],
+  "aspects": [
+    [
+      "sensus",
+      20
+    ],
+    [
+      "vacuos",
+      12
+    ],
+    [
+      "lux",
+      12
+    ]
+  ],
+  "instability": 1,
+  "result": {
+    "item": "horizonslegacy:evanescent_lens",
+    "count": 1
+  }
+}

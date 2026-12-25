@@ -1,0 +1,39 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "horseInfusion",
+  "subject": {
+    "tag": "horizonslegacy:infusion/horses"
+  },
+  "components": [
+    {
+      "tag": "forge:ender_pearls"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "tag": "forge:ender_pearls"
+    },
+    {
+      "tag": "thaumiclegacy:salis_mundus"
+    }
+  ],
+  "aspects": [
+    [
+      "alienis",
+      16
+    ],
+    [
+      "iter",
+      16
+    ],
+    [
+      "vacuos",
+      24
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "entity": "horizonslegacy:endersteed"
+  }
+}

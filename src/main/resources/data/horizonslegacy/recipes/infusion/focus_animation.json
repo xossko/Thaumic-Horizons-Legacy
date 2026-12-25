@@ -1,0 +1,64 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "focusAnimation",
+  "central": [
+    {
+      "item": "thaumiclegacy:primordial_pearl"
+    }
+  ],
+  "components": [
+    {
+      "item": "thaumiclegacy:golem_core_blank"
+    },
+    {
+      "item": "horizonslegacy:blood_syringe"
+    },
+    {
+      "item": "thaumiclegacy:golem_upgrade_air"
+    },
+    {
+      "item": "thaumiclegacy:golem_upgrade_fire"
+    },
+    {
+      "item": "thaumiclegacy:golem_upgrade_order"
+    },
+    {
+      "item": "thaumiclegacy:golem_core_blank"
+    },
+    {
+      "item": "horizonslegacy:blood_syringe"
+    },
+    {
+      "item": "thaumiclegacy:golem_upgrade_earth"
+    },
+    {
+      "item": "thaumiclegacy:golem_upgrade_water"
+    },
+    {
+      "item": "thaumiclegacy:golem_upgrade_entropy"
+    }
+  ],
+  "aspects": [
+    [
+      "humanus",
+      64
+    ],
+    [
+      "motus",
+      64
+    ],
+    [
+      "spiritus",
+      64
+    ],
+    [
+      "fabrico",
+      64
+    ]
+  ],
+  "instability": 10,
+  "result": {
+    "item": "horizonslegacy:focus_animation",
+    "count": 1
+  }
+}

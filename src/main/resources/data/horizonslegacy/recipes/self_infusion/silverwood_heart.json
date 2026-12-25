@@ -1,0 +1,36 @@
+{
+  "type": "horizonslegacy:self_infusion",
+  "research": "silverHeart",
+  "components": [
+    {
+      "item": "thaumiclegacy:silverwood_sapling"
+    },
+    {
+      "item": "thaumiclegacy:silverwood_log"
+    },
+    {
+      "item": "thaumiclegacy:shimmerleaf"
+    },
+    {
+      "item": "thaumiclegacy:silverwood_log"
+    }
+  ],
+  "aspects": [
+    [
+      "ordo",
+      32
+    ],
+    [
+      "sano",
+      32
+    ],
+    [
+      "permutatio",
+      16
+    ]
+  ],
+  "instability": 7,
+  "result": {
+    "trait": "silverwood_heart"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "nodeMonitor",
+  "central": [
+    {
+      "item": "thaumiclegacy:thaumometer"
+    }
+  ],
+  "components": [
+    {
+      "item": "thaumiclegacy:zombie_brain"
+    },
+    {
+      "item": "minecraft:comparator"
+    },
+    {
+      "item": "thaumiclegacy:shard_air"
+    }
+  ],
+  "aspects": [
+    [
+      "auram",
+      2
+    ],
+    [
+      "sensus",
+      8
+    ],
+    [
+      "machina",
+      8
+    ]
+  ],
+  "instability": 2,
+  "result": {
+    "item": "horizonslegacy:node_monitor",
+    "count": 1
+  }
+}

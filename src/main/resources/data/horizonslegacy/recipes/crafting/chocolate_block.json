@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "horizonslegacy:chocolate_bar"
+    },
+    {
+      "item": "horizonslegacy:chocolate_bar"
+    },
+    {
+      "item": "horizonslegacy:chocolate_bar"
+    },
+    {
+      "item": "horizonslegacy:chocolate_bar"
+    },
+    {
+      "item": "horizonslegacy:chocolate_bar"
+    },
+    {
+      "item": "horizonslegacy:chocolate_bar"
+    },
+    {
+      "item": "horizonslegacy:chocolate_bar"
+    },
+    {
+      "item": "horizonslegacy:chocolate_bar"
+    },
+    {
+      "item": "horizonslegacy:chocolate_bar"
+    }
+  ],
+  "result": {
+    "item": "horizonslegacy:chocolate_block",
+    "count": 1
+  }
+}

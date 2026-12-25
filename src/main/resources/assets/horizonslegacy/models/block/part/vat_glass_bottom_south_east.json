@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "south": "horizonslegacy:block/vatbottomright",
+    "east": "horizonslegacy:block/vatbottomleft",
+    "particle": "horizonslegacy:block/vatbottomright"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "shade": false,
+      "faces": {
+        "south": {
+          "texture": "#south"
+        },
+        "east": {
+          "texture": "#east"
+        }
+      }
+    }
+  ]
+}

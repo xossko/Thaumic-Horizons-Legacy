@@ -1,0 +1,64 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="LGPL-3.0-or-later"
+
+[[mods]]
+modId="horizonslegacy"
+version="${mod_version}"
+displayName="Thaumic Horizons Legacy"
+logoFile="assets/horizonslegacy/textures/logo.png"
+authors="Kentington (Thaumic Horizons), the GregTech: New Horizons team (its 1.7.10 continuation); port to Minecraft 1.20.1 by Vladisss"
+credits='''Thaumic Horizons was created by Kentington and is continued for Minecraft 1.7.10 by the GregTech: New Horizons team (https://github.com/GTNewHorizons/ThaumicHorizons) under the GNU Lesser General Public License 3.0 or later, with Kentington's permission. This port carries the same licence. Thaumcraft is copyrighted by Azanor, all rights reserved: this jar contains no Thaumcraft code or assets. Not affiliated with or endorsed by Kentington, the GregTech: New Horizons team or Azanor.'''
+description='''Thaumic Horizons, the Thaumcraft 4 addon by Kentington, on Minecraft 1.20.1 as an addon to Thaumic Legacy.
+
+Needs Thaumic Legacy ${tl_floor} or newer and Curios.'''
+
+[[dependencies.horizonslegacy]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47.4,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.horizonslegacy]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.20.2)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.horizonslegacy]]
+    modId="curios"
+    mandatory=true
+    versionRange="[5.4,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.horizonslegacy]]
+    modId="thaumiclegacy"
+    mandatory=true
+    versionRange="${tl_range}"
+    ordering="AFTER"
+    side="BOTH"
+
+# Optional: used when installed. Forge refuses to start a game whose optional mod is outside its range.
+[[dependencies.horizonslegacy]]
+    modId="jei"
+    mandatory=false
+    versionRange="[15.20,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.horizonslegacy]]
+    modId="jade"
+    mandatory=false
+    versionRange="[11.11,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.horizonslegacy]]
+    modId="epicfight"
+    mandatory=false
+    versionRange="[20.14.17,)"
+    ordering="AFTER"
+    side="BOTH"

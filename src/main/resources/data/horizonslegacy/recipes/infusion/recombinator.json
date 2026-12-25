@@ -1,0 +1,58 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "recombinator",
+  "central": [
+    {
+      "item": "thaumiclegacy:primordial_pearl"
+    }
+  ],
+  "components": [
+    {
+      "item": "thaumiclegacy:filter"
+    },
+    {
+      "item": "horizonslegacy:planar_conduit"
+    },
+    {
+      "item": "thaumiclegacy:filter"
+    },
+    {
+      "item": "thaumiclegacy:node_transducer"
+    },
+    {
+      "item": "thaumiclegacy:filter"
+    },
+    {
+      "item": "horizonslegacy:planar_conduit"
+    },
+    {
+      "item": "thaumiclegacy:filter"
+    },
+    {
+      "item": "thaumiclegacy:node_stabilizer"
+    }
+  ],
+  "aspects": [
+    [
+      "permutatio",
+      32
+    ],
+    [
+      "auram",
+      20
+    ],
+    [
+      "fabrico",
+      32
+    ],
+    [
+      "potentia",
+      32
+    ]
+  ],
+  "instability": 9,
+  "result": {
+    "item": "horizonslegacy:recombinator",
+    "count": 1
+  }
+}

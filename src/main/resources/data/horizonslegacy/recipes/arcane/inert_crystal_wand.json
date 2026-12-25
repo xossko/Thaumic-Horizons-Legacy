@@ -1,0 +1,33 @@
+{
+  "type": "thaumiclegacy:arcane",
+  "research": "crystalWand",
+  "aspects": {
+    "aer": 25,
+    "terra": 25,
+    "ignis": 25,
+    "aqua": 25,
+    "ordo": 25,
+    "perditio": 25
+  },
+  "recipe": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "  B",
+      " C ",
+      "B  "
+    ],
+    "key": {
+      "C": {
+        "item": "thaumiclegacy:crystal_mixed"
+      },
+      "B": {
+        "item": "thaumiclegacy:shard_balanced"
+      }
+    },
+    "result": {
+      "item": "horizonslegacy:inert_crystal_wand",
+      "count": 1
+    }
+  }
+}

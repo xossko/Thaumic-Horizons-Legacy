@@ -1,0 +1,199 @@
+{
+  "parent": "horizonslegacy:block/machine",
+  "loader": "forge:composite",
+  "textures": {
+    "particle": "minecraft:block/iron_block"
+  },
+  "children": {
+    "lock": {
+      "loader": "forge:obj",
+      "model": "thaumiclegacy:textures/models/node_stabilizer.obj",
+      "mtl_override": "horizonslegacy:models/block/plain.mtl",
+      "flip_v": true,
+      "emissive_ambient": false,
+      "render_type": "minecraft:cutout",
+      "textures": {
+        "texture": "thaumiclegacy:models/node_converter",
+        "particle": "thaumiclegacy:models/node_converter"
+      },
+      "transform": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        ]
+      },
+      "visibility": {
+        "lock": true,
+        "piston": false
+      }
+    },
+    "piston_0": {
+      "loader": "forge:obj",
+      "model": "thaumiclegacy:textures/models/node_stabilizer.obj",
+      "mtl_override": "horizonslegacy:models/block/plain.mtl",
+      "flip_v": true,
+      "emissive_ambient": false,
+      "render_type": "minecraft:cutout",
+      "textures": {
+        "texture": "thaumiclegacy:models/node_converter",
+        "particle": "thaumiclegacy:models/node_converter"
+      },
+      "transform": {
+        "matrix": [
+          [
+            0.707107,
+            0.0,
+            0.707107,
+            0.707107
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.5
+          ],
+          [
+            -0.707107,
+            0.0,
+            0.707107,
+            -0.5
+          ]
+        ]
+      },
+      "visibility": {
+        "lock": false,
+        "piston": true
+      }
+    },
+    "piston_1": {
+      "loader": "forge:obj",
+      "model": "thaumiclegacy:textures/models/node_stabilizer.obj",
+      "mtl_override": "horizonslegacy:models/block/plain.mtl",
+      "flip_v": true,
+      "emissive_ambient": false,
+      "render_type": "minecraft:cutout",
+      "textures": {
+        "texture": "thaumiclegacy:models/node_converter",
+        "particle": "thaumiclegacy:models/node_converter"
+      },
+      "transform": {
+        "matrix": [
+          [
+            0.0,
+            -1.0,
+            0.0,
+            -0.5
+          ],
+          [
+            0.707107,
+            0.0,
+            0.707107,
+            0.707107
+          ],
+          [
+            -0.707107,
+            0.0,
+            0.707107,
+            -0.5
+          ]
+        ]
+      },
+      "visibility": {
+        "lock": false,
+        "piston": true
+      }
+    },
+    "piston_2": {
+      "loader": "forge:obj",
+      "model": "thaumiclegacy:textures/models/node_stabilizer.obj",
+      "mtl_override": "horizonslegacy:models/block/plain.mtl",
+      "flip_v": true,
+      "emissive_ambient": false,
+      "render_type": "minecraft:cutout",
+      "textures": {
+        "texture": "thaumiclegacy:models/node_converter",
+        "particle": "thaumiclegacy:models/node_converter"
+      },
+      "transform": {
+        "matrix": [
+          [
+            -0.707107,
+            0.0,
+            -0.707107,
+            -0.707107
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0,
+            -0.5
+          ],
+          [
+            -0.707107,
+            0.0,
+            0.707107,
+            -0.5
+          ]
+        ]
+      },
+      "visibility": {
+        "lock": false,
+        "piston": true
+      }
+    },
+    "piston_3": {
+      "loader": "forge:obj",
+      "model": "thaumiclegacy:textures/models/node_stabilizer.obj",
+      "mtl_override": "horizonslegacy:models/block/plain.mtl",
+      "flip_v": true,
+      "emissive_ambient": false,
+      "render_type": "minecraft:cutout",
+      "textures": {
+        "texture": "thaumiclegacy:models/node_converter",
+        "particle": "thaumiclegacy:models/node_converter"
+      },
+      "transform": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.5
+          ],
+          [
+            -0.707107,
+            0.0,
+            -0.707107,
+            -0.707107
+          ],
+          [
+            -0.707107,
+            0.0,
+            0.707107,
+            -0.5
+          ]
+        ]
+      },
+      "visibility": {
+        "lock": false,
+        "piston": true
+      }
+    }
+  }
+}

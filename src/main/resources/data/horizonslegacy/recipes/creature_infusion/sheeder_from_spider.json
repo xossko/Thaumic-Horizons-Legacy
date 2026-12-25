@@ -1,0 +1,39 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "sheederInfusion",
+  "subject": {
+    "entity": "minecraft:spider"
+  },
+  "components": [
+    {
+      "item": "thaumiclegacy:zombie_brain"
+    },
+    {
+      "tag": "minecraft:wool"
+    },
+    {
+      "tag": "minecraft:wool"
+    },
+    {
+      "tag": "minecraft:wool"
+    }
+  ],
+  "aspects": [
+    [
+      "pannus",
+      32
+    ],
+    [
+      "permutatio",
+      8
+    ],
+    [
+      "cognitio",
+      16
+    ]
+  ],
+  "instability": 5,
+  "result": {
+    "entity": "horizonslegacy:sheeder"
+  }
+}

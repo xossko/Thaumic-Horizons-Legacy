@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "thaumiclegacy:thaumium_block",
+      "required": false
+    },
+    "#forge:storage_blocks/coal"
+  ]
+}

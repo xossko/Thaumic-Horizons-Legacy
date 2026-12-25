@@ -1,0 +1,6 @@
+{
+  "parent": "thaumiclegacy:item/flat",
+  "textures": {
+    "layer0": "minecraft:item/cod"
+  }
+}

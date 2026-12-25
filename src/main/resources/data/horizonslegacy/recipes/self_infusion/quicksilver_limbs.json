@@ -1,0 +1,50 @@
+{
+  "type": "horizonslegacy:self_infusion",
+  "research": "selfInfusion",
+  "components": [
+    {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:potion",
+      "nbt": {
+        "Potion": "minecraft:strong_swiftness"
+      }
+    },
+    {
+      "tag": "thaumiclegacy:quicksilver"
+    },
+    {
+      "tag": "thaumiclegacy:void_metal"
+    },
+    {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:potion",
+      "nbt": {
+        "Potion": "minecraft:strong_swiftness"
+      }
+    },
+    {
+      "tag": "thaumiclegacy:quicksilver"
+    },
+    {
+      "tag": "thaumiclegacy:void_metal"
+    }
+  ],
+  "aspects": [
+    [
+      "motus",
+      64
+    ],
+    [
+      "machina",
+      32
+    ],
+    [
+      "volatus",
+      32
+    ]
+  ],
+  "instability": 4,
+  "result": {
+    "trait": "quicksilver_limbs"
+  }
+}

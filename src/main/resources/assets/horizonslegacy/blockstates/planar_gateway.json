@@ -1,0 +1,58 @@
+{
+  "variants": {
+    "axis=x,part=low_top": {
+      "model": "horizonslegacy:block/gateway/low_top_x"
+    },
+    "axis=x,part=low_bottom": {
+      "model": "horizonslegacy:block/gateway/low_bottom_x"
+    },
+    "axis=x,part=top_low": {
+      "model": "horizonslegacy:block/gateway/top_low_x"
+    },
+    "axis=x,part=top_high": {
+      "model": "horizonslegacy:block/gateway/top_high_x"
+    },
+    "axis=x,part=high_top": {
+      "model": "horizonslegacy:block/gateway/high_top_x"
+    },
+    "axis=x,part=high_bottom": {
+      "model": "horizonslegacy:block/gateway/high_bottom_x"
+    },
+    "axis=x,part=low": {
+      "model": "horizonslegacy:block/gateway/low_x"
+    },
+    "axis=x,part=high": {
+      "model": "horizonslegacy:block/gateway/high_x"
+    },
+    "axis=x,part=bottom": {
+      "model": "horizonslegacy:block/gateway/bottom_x"
+    },
+    "axis=z,part=low_top": {
+      "model": "horizonslegacy:block/gateway/low_top_z"
+    },
+    "axis=z,part=low_bottom": {
+      "model": "horizonslegacy:block/gateway/low_bottom_z"
+    },
+    "axis=z,part=top_low": {
+      "model": "horizonslegacy:block/gateway/top_low_z"
+    },
+    "axis=z,part=top_high": {
+      "model": "horizonslegacy:block/gateway/top_high_z"
+    },
+    "axis=z,part=high_top": {
+      "model": "horizonslegacy:block/gateway/high_top_z"
+    },
+    "axis=z,part=high_bottom": {
+      "model": "horizonslegacy:block/gateway/high_bottom_z"
+    },
+    "axis=z,part=low": {
+      "model": "horizonslegacy:block/gateway/low_z"
+    },
+    "axis=z,part=high": {
+      "model": "horizonslegacy:block/gateway/high_z"
+    },
+    "axis=z,part=bottom": {
+      "model": "horizonslegacy:block/gateway/bottom_z"
+    }
+  }
+}

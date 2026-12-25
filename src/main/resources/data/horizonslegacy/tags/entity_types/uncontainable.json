@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "#forge:bosses",
+    "thaumiclegacy:eldritch_warden",
+    "thaumiclegacy:eldritch_golem",
+    "thaumiclegacy:cultist_leader",
+    "thaumiclegacy:cultist_portal",
+    "thaumiclegacy:taintacle_giant",
+    "thaumiclegacy:golem",
+    "horizonslegacy:animated_golem",
+    {
+      "id": "#c:bosses",
+      "required": false
+    },
+    {
+      "id": "#blue_skies:bosses",
+      "required": false
+    }
+  ]
+}

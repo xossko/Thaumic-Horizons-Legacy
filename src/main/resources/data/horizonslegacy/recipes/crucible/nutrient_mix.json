@@ -1,0 +1,16 @@
+{
+  "type": "thaumiclegacy:crucible",
+  "research": "incarnationVat",
+  "catalyst": [
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "aspects": {
+    "fames": 2
+  },
+  "result": {
+    "item": "horizonslegacy:nutrient_mix",
+    "count": 1
+  }
+}

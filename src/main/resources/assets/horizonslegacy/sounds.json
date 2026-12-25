@@ -1,0 +1,12 @@
+{
+  "planar_vortex": {
+    "category": "ambient",
+    "subtitle": "subtitles.horizonslegacy.planar_vortex",
+    "sounds": [
+      {
+        "name": "horizonslegacy:planar_vortex",
+        "stream": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "thaumiclegacy:crucible",
+  "research": "fleshLeather",
+  "catalyst": [
+    {
+      "item": "minecraft:rotten_flesh"
+    }
+  ],
+  "aspects": {
+    "fabrico": 1,
+    "pannus": 1,
+    "ordo": 1
+  },
+  "result": {
+    "item": "minecraft:leather",
+    "count": 1
+  }
+}

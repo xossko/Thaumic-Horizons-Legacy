@@ -1,0 +1,48 @@
+{
+  "type": "horizonslegacy:self_infusion",
+  "research": "selfInfusion",
+  "components": [
+    {
+      "item": "minecraft:leather_helmet"
+    },
+    {
+      "tag": "forge:gems/diamond"
+    },
+    {
+      "item": "minecraft:leather_chestplate"
+    },
+    {
+      "tag": "forge:storage_blocks/diamond"
+    },
+    {
+      "item": "minecraft:leather_leggings"
+    },
+    {
+      "tag": "forge:gems/diamond"
+    },
+    {
+      "item": "minecraft:leather_boots"
+    },
+    {
+      "tag": "forge:storage_blocks/diamond"
+    }
+  ],
+  "aspects": [
+    [
+      "tutamen",
+      32
+    ],
+    [
+      "vitreus",
+      32
+    ],
+    [
+      "humanus",
+      16
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "trait": "diamondflesh"
+  }
+}

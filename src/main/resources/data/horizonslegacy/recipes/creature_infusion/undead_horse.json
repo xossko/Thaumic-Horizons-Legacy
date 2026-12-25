@@ -1,0 +1,35 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "horseInfusion",
+  "subject": {
+    "tag": "horizonslegacy:infusion/horses"
+  },
+  "components": [
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    }
+  ],
+  "aspects": [
+    [
+      "mortuus",
+      8
+    ],
+    [
+      "exanimis",
+      8
+    ]
+  ],
+  "instability": 2,
+  "result": {
+    "entity": "horizonslegacy:undead_horse"
+  }
+}

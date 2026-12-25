@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "horizonslegacy:unidentifiable_meat_nugget"
+    },
+    {
+      "item": "thaumiclegacy:nugget_chicken"
+    },
+    {
+      "item": "thaumiclegacy:nugget_pork"
+    }
+  ],
+  "result": {
+    "item": "thaumiclegacy:triple_meat_treat",
+    "count": 1
+  }
+}

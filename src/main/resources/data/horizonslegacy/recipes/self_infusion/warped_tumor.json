@@ -1,0 +1,40 @@
+{
+  "type": "horizonslegacy:self_infusion",
+  "research": "warpedTumor",
+  "components": [
+    {
+      "item": "thaumiclegacy:flesh_block"
+    },
+    {
+      "item": "thaumiclegacy:void_seed"
+    },
+    {
+      "item": "thaumiclegacy:obsidian_totem"
+    },
+    {
+      "item": "thaumiclegacy:void_seed"
+    }
+  ],
+  "aspects": [
+    [
+      "vitium",
+      32
+    ],
+    [
+      "alienis",
+      32
+    ],
+    [
+      "vinculum",
+      32
+    ],
+    [
+      "corpus",
+      32
+    ]
+  ],
+  "instability": 9,
+  "result": {
+    "trait": "warped_tumor"
+  }
+}

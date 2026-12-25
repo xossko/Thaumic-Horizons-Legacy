@@ -1,0 +1,3595 @@
+{
+  "entries": [
+    {
+      "key": "alternateGolemBell",
+      "category": "ThaumicHorizons",
+      "column": -2,
+      "row": 0,
+      "complexity": 1,
+      "aspects": {},
+      "parents": [],
+      "hidden_parents": [],
+      "siblings": [
+        "GOLEMBELL"
+      ],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "thaumiclegacy:golem_bell",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.alternateGolemBell1"
+        },
+        {
+          "type": "arcane",
+          "recipes": [
+            "horizonslegacy:arcane/golem_bell"
+          ]
+        }
+      ],
+      "condition": "horizonslegacy:alternate_golem_bell"
+    },
+    {
+      "key": "alcheponics",
+      "category": "ThaumicHorizons",
+      "column": 0,
+      "row": 0,
+      "complexity": 1,
+      "aspects": {
+        "messis": 5,
+        "herba": 5,
+        "lux": 5
+      },
+      "parents": [],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [],
+      "warp": 0,
+      "icon_item": {
+        "item": "minecraft:wheat",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.alcheponics1"
+        },
+        {
+          "type": "crucible",
+          "recipes": [
+            "horizonslegacy:crucible/wheat"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.alcheponics2"
+        },
+        {
+          "type": "crucible",
+          "recipes": [
+            "horizonslegacy:crucible/carrot"
+          ]
+        },
+        {
+          "type": "crucible",
+          "recipes": [
+            "horizonslegacy:crucible/potato"
+          ]
+        },
+        {
+          "type": "crucible",
+          "recipes": [
+            "horizonslegacy:crucible/melon"
+          ]
+        },
+        {
+          "type": "crucible",
+          "recipes": [
+            "horizonslegacy:crucible/pumpkin"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "alchIncubation",
+      "category": "ThaumicHorizons",
+      "column": 2,
+      "row": 0,
+      "complexity": 1,
+      "aspects": {
+        "bestia": 4,
+        "victus": 2,
+        "ignis": 2
+      },
+      "parents": [
+        "alcheponics"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "secondary"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:incubated_egg",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.alchIncubation1"
+        },
+        {
+          "type": "crucible",
+          "recipes": [
+            "horizonslegacy:crucible/incubated_egg"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "meatGrowth",
+      "category": "ThaumicHorizons",
+      "column": 4,
+      "row": 0,
+      "complexity": 2,
+      "aspects": {
+        "corpus": 6,
+        "victus": 4,
+        "bestia": 4,
+        "fabrico": 4
+      },
+      "parents": [
+        "alchIncubation"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [],
+      "warp": 0,
+      "icon_item": {
+        "item": "minecraft:beef",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.meatGrowth1"
+        },
+        {
+          "type": "crucible",
+          "recipes": [
+            "horizonslegacy:crucible/porkchop",
+            "horizonslegacy:crucible/beef",
+            "horizonslegacy:crucible/chicken"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fleshLeather",
+      "category": "ThaumicHorizons",
+      "column": 6,
+      "row": -1,
+      "complexity": 1,
+      "aspects": {
+        "corpus": 4,
+        "pannus": 6,
+        "fabrico": 4
+      },
+      "parents": [
+        "meatGrowth"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "secondary"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "minecraft:leather",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.fleshLeather1"
+        },
+        {
+          "type": "crucible",
+          "recipes": [
+            "horizonslegacy:crucible/leather_from_beef",
+            "horizonslegacy:crucible/leather_from_porkchop",
+            "horizonslegacy:crucible/leather_from_rotten_flesh"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "shardTrans",
+      "category": "ThaumicHorizons",
+      "column": 1,
+      "row": 2,
+      "complexity": 2,
+      "aspects": {
+        "permutatio": 4,
+        "vitreus": 4,
+        "ignis": 2,
+        "aqua": 2,
+        "terra": 2,
+        "aer": 2,
+        "ordo": 2,
+        "perditio": 2
+      },
+      "parents": [],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "secondary"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "thaumiclegacy:shard_balanced",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.shardTrans1"
+        },
+        {
+          "type": "crucible",
+          "recipes": [
+            "horizonslegacy:crucible/shard_fire",
+            "horizonslegacy:crucible/shard_water",
+            "horizonslegacy:crucible/shard_air",
+            "horizonslegacy:crucible/shard_earth",
+            "horizonslegacy:crucible/shard_order",
+            "horizonslegacy:crucible/shard_entropy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "etherealShard",
+      "category": "ThaumicHorizons",
+      "column": 1,
+      "row": 4,
+      "complexity": 3,
+      "aspects": {
+        "auram": 8,
+        "potentia": 16,
+        "vacuos": 16,
+        "praecantatio": 8
+      },
+      "parents": [
+        "shardTrans"
+      ],
+      "hidden_parents": [
+        "INFUSION",
+        "VISPOWER"
+      ],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:ethereal_shard",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.etherealShard1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/ethereal_shard"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.etherealShard2"
+        }
+      ]
+    },
+    {
+      "key": "alchemite",
+      "category": "ThaumicHorizons",
+      "column": 3,
+      "row": 6,
+      "complexity": 2,
+      "aspects": {
+        "ignis": 2,
+        "perditio": 2,
+        "potentia": 4,
+        "vitreus": 4,
+        "permutatio": 2
+      },
+      "parents": [],
+      "hidden_parents": [
+        "ESSENTIACRYSTAL"
+      ],
+      "siblings": [],
+      "flags": [],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:alchemite",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.alchemite1"
+        },
+        {
+          "type": "crucible",
+          "recipes": [
+            "horizonslegacy:crucible/alchemite"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "visDynamo",
+      "category": "ThaumicHorizons",
+      "column": 3,
+      "row": 2,
+      "complexity": 2,
+      "aspects": {
+        "auram": 5,
+        "machina": 5,
+        "potentia": 5
+      },
+      "parents": [],
+      "hidden_parents": [
+        "INFUSION",
+        "VISPOWER"
+      ],
+      "siblings": [],
+      "flags": [],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:vis_dynamo",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.visDynamo1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/vis_dynamo"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "essentiaDynamo",
+      "category": "ThaumicHorizons",
+      "column": 3,
+      "row": 4,
+      "complexity": 2,
+      "aspects": {
+        "auram": 5,
+        "machina": 5,
+        "potentia": 5,
+        "aqua": 5
+      },
+      "parents": [
+        "visDynamo"
+      ],
+      "hidden_parents": [
+        "INFUSION",
+        "VISPOWER",
+        "THAUMIUM"
+      ],
+      "siblings": [],
+      "flags": [
+        "secondary",
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:essentia_dynamo",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.essentiaDynamo1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/essentia_dynamo"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.essentiaDynamo2"
+        }
+      ]
+    },
+    {
+      "key": "nodeMonitor",
+      "category": "ThaumicHorizons",
+      "column": 1,
+      "row": 6,
+      "complexity": 1,
+      "aspects": {
+        "auram": 3,
+        "machina": 3,
+        "sensus": 3
+      },
+      "parents": [
+        "INFUSION"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:node_monitor",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.nodeMonitor1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/node_monitor"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "soulExtractor",
+      "category": "ThaumicHorizons",
+      "column": 5,
+      "row": 6,
+      "complexity": 1,
+      "aspects": {
+        "spiritus": 4,
+        "vinculum": 4,
+        "terra": 4,
+        "permutatio": 4
+      },
+      "parents": [
+        "JARBRAIN",
+        "ENCHFABRIC"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "hidden"
+      ],
+      "warp": 3,
+      "icon_item": {
+        "item": "horizonslegacy:soul_sieve",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [
+        {
+          "item": "minecraft:soul_sand",
+          "count": 1,
+          "nbt": ""
+        }
+      ],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.soulExtractor1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/soul_sieve"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.soulExtractor2"
+        }
+      ]
+    },
+    {
+      "key": "soulKnowledge",
+      "category": "ThaumicHorizons",
+      "column": 7,
+      "row": 6,
+      "complexity": 2,
+      "aspects": {
+        "spiritus": 4,
+        "sano": 4,
+        "cognitio": 4
+      },
+      "parents": [
+        "soulExtractor"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 2,
+      "icon_item": {
+        "item": "horizonslegacy:inspiratron",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.soulKnowledge1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/inspiratron"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.soulKnowledge2"
+        }
+      ]
+    },
+    {
+      "key": "soulAssembler",
+      "category": "ThaumicHorizons",
+      "column": 9,
+      "row": 6,
+      "complexity": 3,
+      "aspects": {
+        "spiritus": 4,
+        "sano": 4,
+        "cognitio": 4
+      },
+      "parents": [
+        "soulKnowledge"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 2,
+      "icon_item": {
+        "item": "horizonslegacy:soulforge",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.soulAssembler1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/soulforge"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.soulAssembler2"
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.soulAssembler3"
+        }
+      ]
+    },
+    {
+      "key": "focusContainment",
+      "category": "ThaumicHorizons",
+      "column": 8,
+      "row": -3,
+      "complexity": 3,
+      "aspects": {
+        "vinculum": 6,
+        "vacuos": 6,
+        "iter": 2
+      },
+      "parents": [],
+      "hidden_parents": [
+        "DISTILESSENTIA",
+        "FOCUSPORTABLEHOLE"
+      ],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:focus_containment",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.focusContainment1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/focus_containment"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.focusContainment2"
+        }
+      ]
+    },
+    {
+      "key": "mirrorAmulet",
+      "category": "ThaumicHorizons",
+      "column": 17,
+      "row": 4,
+      "complexity": 2,
+      "aspects": {
+        "mortuus": 5,
+        "perditio": 5,
+        "vacuos": 5
+      },
+      "parents": [
+        "cloneSelf"
+      ],
+      "hidden_parents": [
+        "MIRROR"
+      ],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:mirrored_amulet",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.mirrorAmulet1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/mirrored_amulet"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "essentiaInjection",
+      "category": "ThaumicHorizons",
+      "column": 6,
+      "row": 1,
+      "complexity": 3,
+      "aspects": {
+        "victus": 4,
+        "humanus": 2,
+        "permutatio": 2,
+        "praecantatio": 2
+      },
+      "parents": [
+        "meatGrowth"
+      ],
+      "hidden_parents": [
+        "THAUMATORIUM",
+        "INFUSION"
+      ],
+      "siblings": [],
+      "flags": [],
+      "warp": 1,
+      "icon_item": {
+        "item": "horizonslegacy:blood_syringe",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.essentiaInjection1"
+        },
+        {
+          "type": "arcane",
+          "recipes": [
+            "horizonslegacy:arcane/warded_syringe"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.essentiaInjection2"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/seroconverter"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.essentiaInjection3"
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.essentiaInjection4"
+        }
+      ]
+    },
+    {
+      "key": "blastPhial",
+      "category": "ThaumicHorizons",
+      "column": 6,
+      "row": 3,
+      "complexity": 1,
+      "aspects": {
+        "victus": 2,
+        "ignis": 2,
+        "perditio": 2
+      },
+      "parents": [
+        "essentiaInjection"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "secondary",
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:blood_phial",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.blastPhial1"
+        },
+        {
+          "type": "arcane",
+          "recipes": [
+            "horizonslegacy:arcane/blood_phial"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "injector",
+      "category": "ThaumicHorizons",
+      "column": 8,
+      "row": 3,
+      "complexity": 1,
+      "aspects": {
+        "telum": 3,
+        "machina": 3,
+        "volatus": 3
+      },
+      "parents": [
+        "blastPhial",
+        "BONEBOW"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:injector",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.injector1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/injector"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "healingVat",
+      "category": "ThaumicHorizons",
+      "column": 8,
+      "row": 0,
+      "complexity": 3,
+      "aspects": {
+        "victus": 2,
+        "sano": 4,
+        "machina": 2,
+        "aqua": 2
+      },
+      "parents": [
+        "essentiaInjection",
+        "fleshLeather"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "special"
+      ],
+      "warp": 0,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/misc/vat.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.healingVat1"
+        },
+        {
+          "type": "compound",
+          "construct": {
+            "aspects": {
+              "aqua": 50,
+              "terra": 50,
+              "ordo": 50
+            },
+            "blocks": [
+              "thaumiclegacy:greatwood_planks",
+              "thaumiclegacy:greatwood_planks",
+              "thaumiclegacy:greatwood_planks",
+              "thaumiclegacy:greatwood_planks",
+              "thaumiclegacy:alchemical_construct",
+              "thaumiclegacy:greatwood_planks",
+              "thaumiclegacy:greatwood_planks",
+              "thaumiclegacy:greatwood_planks",
+              "thaumiclegacy:greatwood_planks",
+              "minecraft:glass",
+              "minecraft:glass",
+              "minecraft:glass",
+              "minecraft:glass",
+              "minecraft:water",
+              "minecraft:glass",
+              "minecraft:glass",
+              "minecraft:glass",
+              "minecraft:glass",
+              "minecraft:glass",
+              "minecraft:glass",
+              "minecraft:glass",
+              "minecraft:glass",
+              "minecraft:water",
+              "minecraft:glass",
+              "minecraft:glass",
+              "minecraft:glass",
+              "minecraft:glass",
+              "thaumiclegacy:greatwood_planks",
+              "thaumiclegacy:greatwood_planks",
+              "thaumiclegacy:greatwood_planks",
+              "thaumiclegacy:greatwood_planks",
+              "thaumiclegacy:alchemical_construct",
+              "thaumiclegacy:greatwood_planks",
+              "thaumiclegacy:greatwood_planks",
+              "thaumiclegacy:greatwood_planks",
+              "thaumiclegacy:greatwood_planks"
+            ],
+            "size": [
+              3,
+              4,
+              3
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.healingVat2"
+        },
+        {
+          "type": "text_concealed",
+          "research": "focusContainment",
+          "text": "tc.research_page.healingVatContainment"
+        }
+      ]
+    },
+    {
+      "key": "incarnationVat",
+      "category": "ThaumicHorizons",
+      "column": 10,
+      "row": 1,
+      "complexity": 2,
+      "aspects": {
+        "victus": 3,
+        "fabrico": 3,
+        "bestia": 3,
+        "machina": 2
+      },
+      "parents": [
+        "healingVat"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "secondary",
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "minecraft:cow_spawn_egg",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.incarnationVat1"
+        },
+        {
+          "type": "crucible",
+          "recipes": [
+            "horizonslegacy:crucible/nutrient_mix"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.incarnationVat2"
+        }
+      ]
+    },
+    {
+      "key": "infusionVat",
+      "category": "ThaumicHorizons",
+      "column": 10,
+      "row": -1,
+      "complexity": 3,
+      "aspects": {
+        "praecantatio": 5,
+        "victus": 5,
+        "fabrico": 5,
+        "bestia": 5
+      },
+      "parents": [
+        "healingVat",
+        "INFUSION",
+        "focusContainment"
+      ],
+      "hidden_parents": [],
+      "siblings": [
+        "generalInfusion"
+      ],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:modified_runic_matrix",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.infusionVat1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/modified_runic_matrix"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.infusionVat2"
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.infusionVat3"
+        },
+        {
+          "type": "text_concealed",
+          "research": "incarnationVat",
+          "text": "tc.research_page.infusionVatClone"
+        }
+      ]
+    },
+    {
+      "key": "cloneVillager",
+      "category": "ThaumicHorizons",
+      "column": 11,
+      "row": 4,
+      "complexity": 3,
+      "aspects": {
+        "spiritus": 8,
+        "humanus": 8,
+        "sano": 8
+      },
+      "parents": [
+        "incarnationVat",
+        "soulAssembler"
+      ],
+      "hidden_parents": [],
+      "siblings": [
+        "nightmare"
+      ],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 3,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/misc/villager.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.cloneVillager1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/corpse_effigy"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.cloneVillager2"
+        }
+      ]
+    },
+    {
+      "key": "nightmare",
+      "category": "ThaumicHorizons",
+      "column": 13,
+      "row": 4,
+      "complexity": 1,
+      "aspects": {
+        "spiritus": 1
+      },
+      "parents": [
+        "cloneVillager"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "round",
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/misc/skull.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.nightmare1"
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.nightmare2"
+        }
+      ]
+    },
+    {
+      "key": "cloneSelf",
+      "category": "ThaumicHorizons",
+      "column": 15,
+      "row": 4,
+      "complexity": 2,
+      "aspects": {
+        "spiritus": 4,
+        "vinculum": 4,
+        "humanus": 4,
+        "sano": 4
+      },
+      "parents": [
+        "nightmare",
+        "PRIMPEARL"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 5,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/misc/steve.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.cloneSelf1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/soul_beacon"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.cloneSelf2"
+        }
+      ]
+    },
+    {
+      "key": "lensFire",
+      "category": "ThaumicHorizons",
+      "column": 2,
+      "row": -2,
+      "complexity": 2,
+      "aspects": {
+        "sensus": 3,
+        "lux": 3,
+        "potentia": 2
+      },
+      "parents": [
+        "GOGGLES",
+        "INFUSION"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:illumine_lens",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.lensFire1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/illumine_lens"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lensWater",
+      "category": "ThaumicHorizons",
+      "column": 1,
+      "row": -4,
+      "complexity": 1,
+      "aspects": {
+        "sensus": 4,
+        "permutatio": 2
+      },
+      "parents": [
+        "lensFire",
+        "ARCANEEAR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:echo_lens",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.lensWater1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/echo_lens"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lensEarth",
+      "category": "ThaumicHorizons",
+      "column": 3,
+      "row": -4,
+      "complexity": 1,
+      "aspects": {
+        "sensus": 4,
+        "vacuos": 2,
+        "lux": 2
+      },
+      "parents": [
+        "lensFire"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:evanescent_lens",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.lensEarth1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/evanescent_lens"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lensAir",
+      "category": "ThaumicHorizons",
+      "column": -1,
+      "row": -4,
+      "complexity": 1,
+      "aspects": {
+        "sensus": 4,
+        "auram": 2,
+        "victus": 2,
+        "exanimis": 2
+      },
+      "parents": [
+        "lensFire"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:kirlian_lens",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.lensAir1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/kirlian_lens"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lensOrderEntropy",
+      "category": "ThaumicHorizons",
+      "column": 5,
+      "row": -4,
+      "complexity": 1,
+      "aspects": {
+        "sensus": 4,
+        "cognitio": 4,
+        "praecantatio": 2
+      },
+      "parents": [
+        "lensFire"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:scholars_lens",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.lensOrderEntropy1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/scholars_lens"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lensCase",
+      "category": "ThaumicHorizons",
+      "column": 2,
+      "row": -6,
+      "complexity": 1,
+      "aspects": {
+        "vitreus": 2,
+        "pannus": 4,
+        "vacuos": 2
+      },
+      "parents": [
+        "lensAir",
+        "lensWater",
+        "lensEarth",
+        "lensOrderEntropy",
+        "FOCUSPOUCH"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "secondary",
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:lens_case",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.lensCase1"
+        },
+        {
+          "type": "arcane",
+          "recipes": [
+            "horizonslegacy:arcane/lens_case"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "focusLiquefaction",
+      "category": "ThaumicHorizons",
+      "column": 1,
+      "row": 8,
+      "complexity": 2,
+      "aspects": {
+        "ignis": 3,
+        "metallum": 3,
+        "permutatio": 2
+      },
+      "parents": [
+        "focusIllumination",
+        "FOCUSEXCAVATION"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:focus_liquefaction",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.focusLiquefaction1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/focus_liquefaction"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "focusDisintegration",
+      "category": "ThaumicHorizons",
+      "column": 3,
+      "row": 8,
+      "complexity": 2,
+      "aspects": {
+        "praecantatio": 3,
+        "vitreus": 2,
+        "perditio": 3
+      },
+      "parents": [
+        "focusLiquefaction",
+        "alchemite",
+        "LIQUIDDEATH"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:focus_disintegration",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.focusDisintegration1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/focus_disintegration"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "focusIllumination",
+      "category": "ThaumicHorizons",
+      "column": -1,
+      "row": 6,
+      "complexity": 1,
+      "aspects": {
+        "lux": 2,
+        "potentia": 2,
+        "praecantatio": 1
+      },
+      "parents": [
+        "FOCUSFIRE"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:focus_illumination",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.focusIllumination1"
+        },
+        {
+          "type": "crucible",
+          "recipes": [
+            "horizonslegacy:crucible/focus_illumination"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "focusAnimation",
+      "category": "ThaumicHorizons",
+      "column": 12,
+      "row": -1,
+      "complexity": 3,
+      "aspects": {
+        "humanus": 5,
+        "motus": 5,
+        "spiritus": 5,
+        "fabrico": 3
+      },
+      "parents": [
+        "PRIMPEARL",
+        "golemPowder"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:focus_animation",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.focusAnimation1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/focus_animation"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.focusAnimation2"
+        }
+      ]
+    },
+    {
+      "key": "greatwoodBoat",
+      "category": "ThaumicHorizons",
+      "column": 5,
+      "row": 8,
+      "complexity": 1,
+      "aspects": {
+        "aqua": 1,
+        "iter": 1,
+        "fabrico": 1
+      },
+      "parents": [],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "secondary"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:greatwood_boat",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.greatwoodBoat1"
+        },
+        {
+          "type": "arcane",
+          "recipes": [
+            "horizonslegacy:arcane/greatwood_boat"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumiumBoat",
+      "category": "ThaumicHorizons",
+      "column": 7,
+      "row": 8,
+      "complexity": 1,
+      "aspects": {
+        "ignis": 2,
+        "metallum": 2,
+        "praecantatio": 2
+      },
+      "parents": [
+        "greatwoodBoat",
+        "THAUMIUM"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:thaumium_boat",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.thaumiumBoat1"
+        },
+        {
+          "type": "arcane",
+          "recipes": [
+            "horizonslegacy:arcane/thaumium_boat"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "golemPowder",
+      "category": "ThaumicHorizons",
+      "column": 12,
+      "row": 1,
+      "complexity": 3,
+      "aspects": {
+        "humanus": 3,
+        "spiritus": 3,
+        "motus": 3,
+        "fabrico": 3
+      },
+      "parents": [
+        "GOLEMTHAUMIUM",
+        "ADVANCEDGOLEM",
+        "incarnationVat"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:golem_animation_powder",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.golemPowder1"
+        },
+        {
+          "type": "crucible",
+          "recipes": [
+            "horizonslegacy:crucible/golem_animation_powder"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.golemPowder2"
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.golemPowder3"
+        }
+      ]
+    },
+    {
+      "key": "planarTheory",
+      "category": "ThaumicHorizons",
+      "column": 10,
+      "row": 8,
+      "complexity": 3,
+      "aspects": {
+        "vacuos": 5,
+        "praecantatio": 5,
+        "alienis": 5
+      },
+      "parents": [
+        "VISPOWER",
+        "VOIDMETAL"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:planar_conduit",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.planarTheory1"
+        },
+        {
+          "type": "arcane",
+          "recipes": [
+            "horizonslegacy:arcane/planar_conduit"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.planarTheory2"
+        }
+      ]
+    },
+    {
+      "key": "transductionAmplifier",
+      "category": "ThaumicHorizons",
+      "column": 12,
+      "row": 6,
+      "complexity": 3,
+      "aspects": {
+        "auram": 4,
+        "potentia": 4,
+        "vacuos": 3
+      },
+      "parents": [
+        "planarTheory"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:transduction_amplifier",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.transductionAmplifier1"
+        },
+        {
+          "type": "arcane",
+          "recipes": [
+            "horizonslegacy:arcane/transduction_amplifier"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.transductionAmplifier2"
+        }
+      ]
+    },
+    {
+      "key": "vortexStabilizer",
+      "category": "ThaumicHorizons",
+      "column": 12,
+      "row": 10,
+      "complexity": 2,
+      "aspects": {
+        "auram": 3,
+        "fames": 3,
+        "vinculum": 3
+      },
+      "parents": [
+        "planarTheory"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:vortex_attenuator",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.vortexStabilizer1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/vortex_attenuator"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "recombinator",
+      "category": "ThaumicHorizons",
+      "column": 12,
+      "row": 8,
+      "complexity": 3,
+      "aspects": {
+        "auram": 4,
+        "permutatio": 4,
+        "fabrico": 4
+      },
+      "parents": [
+        "planarTheory",
+        "PRIMPEARL"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:recombinator",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.recombinator1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/recombinator"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.recombinator2"
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.recombinator3"
+        }
+      ]
+    },
+    {
+      "key": "planarRift",
+      "category": "ThaumicHorizons",
+      "column": 14,
+      "row": 8,
+      "complexity": 2,
+      "aspects": {
+        "vacuos": 4,
+        "praecantatio": 4,
+        "alienis": 2
+      },
+      "parents": [
+        "vortexStabilizer",
+        "transductionAmplifier"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed",
+        "special"
+      ],
+      "warp": 3,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/misc/rift.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.planarRift1"
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.planarRift2"
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.planarRift3"
+        }
+      ]
+    },
+    {
+      "key": "wispSpawn",
+      "category": "ThaumicHorizons",
+      "column": 15,
+      "row": 6,
+      "complexity": 1,
+      "aspects": {
+        "praecantatio": 2,
+        "vitreus": 2,
+        "victus": 2
+      },
+      "parents": [
+        "planarRift"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/misc/wisp.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.wispSpawn1"
+        }
+      ]
+    },
+    {
+      "key": "crystalWand",
+      "category": "ThaumicHorizons",
+      "column": 15,
+      "row": 10,
+      "complexity": 2,
+      "aspects": {
+        "praecantatio": 4,
+        "vitreus": 4,
+        "potentia": 4
+      },
+      "parents": [
+        "planarRift"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "thaumiclegacy:wand",
+        "count": 1,
+        "nbt": "{cap:\"horizonslegacy:crystalline\",rod:\"horizonslegacy:crystalline\"}"
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.crystalWand1"
+        },
+        {
+          "type": "arcane",
+          "recipes": [
+            "horizonslegacy:arcane/inert_crystal_wand"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "voidPutty",
+      "category": "ThaumicHorizons",
+      "column": 16,
+      "row": 9,
+      "complexity": 2,
+      "aspects": {
+        "permutatio": 3,
+        "fabrico": 3,
+        "metallum": 3
+      },
+      "parents": [
+        "planarRift"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:void_putty",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.voidPutty1"
+        },
+        {
+          "type": "crafting",
+          "recipes": [
+            "horizonslegacy:crafting/void_putty_repair"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "voidGolem",
+      "category": "ThaumicHorizons",
+      "column": 16,
+      "row": 7,
+      "complexity": 1,
+      "aspects": {
+        "vacuos": 2,
+        "motus": 2,
+        "spiritus": 2,
+        "humanus": 2
+      },
+      "parents": [
+        "wispSpawn"
+      ],
+      "hidden_parents": [
+        "golemPowder"
+      ],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 1,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/misc/voidgolem.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.voidGolem1"
+        }
+      ]
+    },
+    {
+      "key": "pocketPlane",
+      "category": "ThaumicHorizons",
+      "column": 18,
+      "row": 8,
+      "complexity": 3,
+      "aspects": {
+        "vacuos": 6,
+        "fabrico": 6,
+        "auram": 6,
+        "machina": 6,
+        "alienis": 6
+      },
+      "parents": [
+        "planarRift",
+        "PRIMPEARL"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/misc/pocketplane.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.pocketPlane1"
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.pocketPlane2"
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.pocketPlane3"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/planar_keystone_from_planar_conduit"
+          ]
+        }
+      ],
+      "condition": "horizonslegacy:pocket_planes"
+    },
+    {
+      "key": "planarClouds",
+      "category": "ThaumicHorizons",
+      "column": 20,
+      "row": 6,
+      "complexity": 1,
+      "aspects": {},
+      "parents": [
+        "pocketPlane"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "lost",
+        "round"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:cloud",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [
+        {
+          "item": "horizonslegacy:cloud",
+          "count": 1,
+          "nbt": ""
+        },
+        {
+          "item": "horizonslegacy:thundercloud",
+          "count": 1,
+          "nbt": ""
+        },
+        {
+          "item": "horizonslegacy:acid_cloud",
+          "count": 1,
+          "nbt": ""
+        },
+        {
+          "item": "horizonslegacy:tumorous_cloud",
+          "count": 1,
+          "nbt": ""
+        },
+        {
+          "item": "horizonslegacy:spore_cloud",
+          "count": 1,
+          "nbt": ""
+        },
+        {
+          "item": "horizonslegacy:plasma_cloud",
+          "count": 1,
+          "nbt": ""
+        },
+        {
+          "item": "horizonslegacy:alloy_cloud",
+          "count": 1,
+          "nbt": ""
+        },
+        {
+          "item": "horizonslegacy:vis_cloud",
+          "count": 1,
+          "nbt": ""
+        },
+        {
+          "item": "horizonslegacy:glyph_cloud",
+          "count": 1,
+          "nbt": ""
+        },
+        {
+          "item": "horizonslegacy:animus_cloud",
+          "count": 1,
+          "nbt": ""
+        }
+      ],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.planarClouds1"
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.planarClouds2"
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.planarClouds3"
+        }
+      ],
+      "condition": "horizonslegacy:pocket_planes"
+    },
+    {
+      "key": "leviathan",
+      "category": "ThaumicHorizons",
+      "column": 20,
+      "row": 10,
+      "complexity": 1,
+      "aspects": {},
+      "parents": [
+        "pocketPlane"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "lost",
+        "round"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:primordial_fossil",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [
+        {
+          "item": "horizonslegacy:primordial_fossil",
+          "count": 1,
+          "nbt": ""
+        }
+      ],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.leviathan1"
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.leviathan2"
+        }
+      ],
+      "condition": "horizonslegacy:pocket_planes"
+    },
+    {
+      "key": "planarKeystone",
+      "category": "ThaumicHorizons",
+      "column": 20,
+      "row": 8,
+      "complexity": 2,
+      "aspects": {
+        "iter": 4,
+        "vacuos": 4,
+        "alienis": 2
+      },
+      "parents": [
+        "pocketPlane"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:keystone_receptacle",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.planarKeystone1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/planar_keystone"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.planarKeystone2"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:infusion/keystone_receptacle"
+          ]
+        },
+        {
+          "type": "compound",
+          "construct": {
+            "aspects": {
+              "aer": 100,
+              "ignis": 100,
+              "aqua": 100,
+              "terra": 100,
+              "ordo": 100,
+              "perditio": 100
+            },
+            "blocks": [
+              "minecraft:lapis_block",
+              "thaumiclegacy:arcane_stone",
+              "horizonslegacy:keystone_receptacle",
+              "thaumiclegacy:arcane_stone",
+              "minecraft:lapis_block",
+              "thaumiclegacy:arcane_stone",
+              null,
+              null,
+              null,
+              "thaumiclegacy:arcane_stone",
+              "thaumiclegacy:arcane_stone",
+              null,
+              null,
+              null,
+              "thaumiclegacy:arcane_stone",
+              "thaumiclegacy:arcane_stone",
+              null,
+              null,
+              null,
+              "thaumiclegacy:arcane_stone",
+              "minecraft:lapis_block",
+              "thaumiclegacy:arcane_stone",
+              "thaumiclegacy:arcane_stone",
+              "thaumiclegacy:arcane_stone",
+              "minecraft:lapis_block"
+            ],
+            "size": [
+              5,
+              5,
+              1
+            ]
+          }
+        }
+      ],
+      "condition": "horizonslegacy:pocket_planes"
+    },
+    {
+      "key": "generalInfusion",
+      "category": "ThaumicHorizons",
+      "column": 12,
+      "row": -3,
+      "complexity": 1,
+      "aspects": {
+        "bestia": 1
+      },
+      "parents": [
+        "infusionVat"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "round",
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:creature_infusion_enderheart",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.generalInfusion1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/quicksilver_limbs"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.generalInfusion2"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/thaumium_claws"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.generalInfusion3"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/awakened_blood"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.generalInfusion4"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/diamondflesh"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.generalInfusion5"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/enderheart"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.generalInfusion6"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/shock_skin"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "instilledLoyalty",
+      "category": "ThaumicHorizons",
+      "column": 15,
+      "row": -1,
+      "complexity": 2,
+      "aspects": {
+        "cognitio": 4,
+        "bestia": 3,
+        "permutatio": 3
+      },
+      "parents": [
+        "generalInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:creature_infusion_instilled_loyalty",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.generalInfusion7"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/instilled_loyalty"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.generalInfusion7b"
+        }
+      ]
+    },
+    {
+      "key": "runicCreature",
+      "category": "ThaumicHorizons",
+      "column": 15,
+      "row": -3,
+      "complexity": 2,
+      "aspects": {
+        "potentia": 4,
+        "tutamen": 4,
+        "praecantatio": 4
+      },
+      "parents": [
+        "generalInfusion",
+        "RUNICAUGMENTATION"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "secondary",
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": null,
+      "icon_texture": "thaumiclegacy:textures/misc/r_runicupg.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.generalInfusion8"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/runic_hide"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eldritchFangs",
+      "category": "ThaumicHorizons",
+      "column": 15,
+      "row": -2,
+      "complexity": 2,
+      "aspects": {
+        "alienis": 4,
+        "telum": 4,
+        "venenum": 4
+      },
+      "parents": [
+        "generalInfusion",
+        "VOIDMETAL"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:creature_infusion_eldritch_fangs",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.generalInfusion9"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/eldritch_fangs"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "portability",
+      "category": "ThaumicHorizons",
+      "column": 15,
+      "row": -4,
+      "complexity": 2,
+      "aspects": {
+        "vacuos": 4,
+        "vinculum": 4
+      },
+      "parents": [
+        "generalInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:creature_infusion_portability",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.portability1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/portability"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sheepInfusion",
+      "category": "ThaumicHorizons",
+      "column": 10,
+      "row": -5,
+      "complexity": 1,
+      "aspects": {
+        "bestia": 3,
+        "pannus": 3,
+        "sensus": 3
+      },
+      "parents": [
+        "generalInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "secondary",
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/item/sheep.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.sheepInfusion1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/chromatic_sheep"
+          ]
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/self_shearing_sheep"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "catInfusion",
+      "category": "ThaumicHorizons",
+      "column": 13,
+      "row": -5,
+      "complexity": 1,
+      "aspects": {
+        "bestia": 5,
+        "praecantatio": 3,
+        "exanimis": 3
+      },
+      "parents": [
+        "generalInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/item/cat.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.catInfusion1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/guardian_panther"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.catInfusion2"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/familiar"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.catInfusion3"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/gravekeeper"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cowInfusion",
+      "category": "ThaumicHorizons",
+      "column": 9,
+      "row": -5,
+      "complexity": 1,
+      "aspects": {
+        "bestia": 5,
+        "limus": 5,
+        "permutatio": 5
+      },
+      "parents": [
+        "generalInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/item/cow.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.cowInfusion1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/chocolate_cow"
+          ]
+        },
+        {
+          "type": "crafting",
+          "recipes": [
+            "horizonslegacy:crafting/chocolate_bar"
+          ]
+        },
+        {
+          "type": "arcane",
+          "recipes": [
+            "horizonslegacy:arcane/chocolate_ice_cream"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.cowInfusion2"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/mooshroom"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chickenInfusion",
+      "category": "ThaumicHorizons",
+      "column": 11,
+      "row": -5,
+      "complexity": 1,
+      "aspects": {
+        "bestia": 5,
+        "limus": 5,
+        "lucrum": 3,
+        "tenebrae": 3
+      },
+      "parents": [
+        "generalInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "secondary",
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/item/chicken.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.chickenInfusion1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/scholars_chicken"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.chickenInfusion2"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/golden_chicken"
+          ]
+        },
+        {
+          "type": "smelting",
+          "item": "horizonslegacy:golden_egg"
+        }
+      ]
+    },
+    {
+      "key": "pigInfusion",
+      "category": "ThaumicHorizons",
+      "column": 12,
+      "row": -5,
+      "complexity": 1,
+      "aspects": {
+        "bestia": 5,
+        "fames": 5,
+        "metallum": 3,
+        "vitium": 3,
+        "sano": 3
+      },
+      "parents": [
+        "generalInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/item/pig.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.pigInfusion1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/ore_boar"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.pigInfusion2"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/taintfeeder"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dogInfusion",
+      "category": "ThaumicHorizons",
+      "column": 14,
+      "row": -5,
+      "complexity": 1,
+      "aspects": {
+        "bestia": 5,
+        "lux": 3,
+        "ignis": 3,
+        "aqua": 3,
+        "praecantatio": 3
+      },
+      "parents": [
+        "generalInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/item/wolf.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.dogInfusion1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/seawolf"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.dogInfusion2"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/lunar_wolf"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.dogInfusion3"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/nether_hound"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "horseInfusion",
+      "category": "ThaumicHorizons",
+      "column": 15,
+      "row": -5,
+      "complexity": 2,
+      "aspects": {
+        "bestia": 4,
+        "iter": 5,
+        "alienis": 4
+      },
+      "parents": [
+        "generalInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/item/horse.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.horseInfusion2"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/endersteed"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.horseInfusion3"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/undead_horse"
+          ]
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/undead_skeletal_horse"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nightmareInfusion",
+      "category": "ThaumicHorizons",
+      "column": 17,
+      "row": -7,
+      "complexity": 2,
+      "aspects": {
+        "ignis": 4,
+        "vacuos": 3,
+        "iter": 3
+      },
+      "parents": [
+        "horseInfusion",
+        "LEVITATOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/item/horse.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.nightmareInfusion1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/nightmare"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.nightmareInfusion2"
+        }
+      ]
+    },
+    {
+      "key": "sheederInfusion",
+      "category": "ThaumicHorizons",
+      "column": 10,
+      "row": -7,
+      "complexity": 2,
+      "aspects": {
+        "pannus": 4,
+        "bestia": 3,
+        "permutatio": 3
+      },
+      "parents": [
+        "sheepInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/item/sheep.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.sheederInfusion1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/sheeder_from_sheep"
+          ]
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:creature_infusion/sheeder_from_spider"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "selfInfusion",
+      "category": "ThaumicHorizons",
+      "column": 14,
+      "row": 1,
+      "complexity": 3,
+      "aspects": {
+        "humanus": 6,
+        "praecantatio": 6,
+        "fabrico": 6
+      },
+      "parents": [
+        "generalInfusion",
+        "cloneSelf"
+      ],
+      "hidden_parents": [],
+      "siblings": [
+        "humanInfusion"
+      ],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": null,
+      "icon_texture": "horizonslegacy:textures/item/humaninfusion.png",
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.selfInfusion1"
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.selfInfusion2"
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.selfInfusion3"
+        }
+      ]
+    },
+    {
+      "key": "humanInfusion",
+      "category": "ThaumicHorizons",
+      "column": 16,
+      "row": 1,
+      "complexity": 1,
+      "aspects": {
+        "humanus": 1
+      },
+      "parents": [
+        "selfInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:self_infusion_quicksilver_limbs",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.humanInfusion1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:self_infusion/quicksilver_limbs"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.humanInfusion3"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:self_infusion/awakened_blood"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.humanInfusion4"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:self_infusion/diamondflesh"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "morphicFingers",
+      "category": "ThaumicHorizons",
+      "column": 19,
+      "row": 2,
+      "complexity": 2,
+      "aspects": {
+        "humanus": 3,
+        "fabrico": 3,
+        "instrumentum": 3,
+        "permutatio": 2
+      },
+      "parents": [
+        "humanInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:self_infusion_morphic_fingers",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.morphicFingers1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:self_infusion/morphic_fingers"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "silverHeart",
+      "category": "ThaumicHorizons",
+      "column": 19,
+      "row": -1,
+      "complexity": 2,
+      "aspects": {
+        "humanus": 3,
+        "ordo": 3,
+        "sano": 3
+      },
+      "parents": [
+        "humanInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:self_infusion_silverwood_heart",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.silverHeart1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:self_infusion/silverwood_heart"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "tc.research_page.silverHeart2"
+        }
+      ]
+    },
+    {
+      "key": "synthSkin",
+      "category": "ThaumicHorizons",
+      "column": 19,
+      "row": 0,
+      "complexity": 2,
+      "aspects": {
+        "humanus": 3,
+        "herba": 3,
+        "fames": 3
+      },
+      "parents": [
+        "humanInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:self_infusion_synthskin",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.synthSkin1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:self_infusion/synthskin"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "amphibious",
+      "category": "ThaumicHorizons",
+      "column": 19,
+      "row": 1,
+      "complexity": 2,
+      "aspects": {
+        "humanus": 3,
+        "aer": 3,
+        "aqua": 3
+      },
+      "parents": [
+        "humanInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "minecraft:cod",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.amphibious1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:self_infusion/amphibious_breath"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "warpedTumor",
+      "category": "ThaumicHorizons",
+      "column": 19,
+      "row": 4,
+      "complexity": 2,
+      "aspects": {
+        "humanus": 3,
+        "vitium": 3,
+        "alienis": 3,
+        "corpus": 3
+      },
+      "parents": [
+        "humanInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:self_infusion_warped_tumor",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.warpedTumor1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:self_infusion/warped_tumor"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "spiderClimb",
+      "category": "ThaumicHorizons",
+      "column": 19,
+      "row": 3,
+      "complexity": 2,
+      "aspects": {
+        "humanus": 3,
+        "bestia": 3,
+        "motus": 3,
+        "limus": 3
+      },
+      "parents": [
+        "humanInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:self_infusion_spider_climb",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.spiderClimb1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:self_infusion/spider_climb"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chameleonSkin",
+      "category": "ThaumicHorizons",
+      "column": 19,
+      "row": -2,
+      "complexity": 2,
+      "aspects": {
+        "sensus": 4,
+        "permutatio": 4,
+        "vacuos": 4
+      },
+      "parents": [
+        "humanInfusion"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "flags": [
+        "concealed"
+      ],
+      "warp": 0,
+      "icon_item": {
+        "item": "horizonslegacy:self_infusion_chameleon_skin",
+        "count": 1,
+        "nbt": ""
+      },
+      "icon_texture": null,
+      "item_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "pages": [
+        {
+          "type": "text",
+          "text": "tc.research_page.chameleonSkin1"
+        },
+        {
+          "type": "infusion",
+          "recipes": [
+            "horizonslegacy:self_infusion/chameleon_skin"
+          ]
+        }
+      ]
+    }
+  ]
+}

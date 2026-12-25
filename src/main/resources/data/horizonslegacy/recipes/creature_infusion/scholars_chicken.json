@@ -1,0 +1,33 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "chickenInfusion",
+  "subject": {
+    "entity": "minecraft:chicken"
+  },
+  "components": [
+    {
+      "tag": "thaumiclegacy:dyes/black"
+    },
+    {
+      "tag": "forge:shears"
+    }
+  ],
+  "aspects": [
+    [
+      "tenebrae",
+      4
+    ],
+    [
+      "limus",
+      4
+    ],
+    [
+      "permutatio",
+      2
+    ]
+  ],
+  "instability": 2,
+  "result": {
+    "entity": "horizonslegacy:scholars_chicken"
+  }
+}

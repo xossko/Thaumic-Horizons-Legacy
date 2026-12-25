@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:ghast",
+    "minecraft:enderman",
+    "minecraft:witch",
+    "minecraft:blaze",
+    "minecraft:magma_cube",
+    "thaumiclegacy:pech",
+    "#thaumiclegacy:tainted",
+    "thaumiclegacy:wisp",
+    "thaumiclegacy:golem"
+  ]
+}

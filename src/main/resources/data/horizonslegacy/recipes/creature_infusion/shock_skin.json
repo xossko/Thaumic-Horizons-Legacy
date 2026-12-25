@@ -1,0 +1,36 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "infusionVat",
+  "components": [
+    {
+      "tag": "forge:gems/quartz"
+    },
+    {
+      "item": "thaumiclegacy:shard_air"
+    },
+    {
+      "tag": "forge:gems/quartz"
+    },
+    {
+      "tag": "forge:dusts/redstone"
+    }
+  ],
+  "aspects": [
+    [
+      "potentia",
+      16
+    ],
+    [
+      "telum",
+      12
+    ],
+    [
+      "tempestas",
+      4
+    ]
+  ],
+  "instability": 5,
+  "result": {
+    "trait": "shock_skin"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "pigInfusion",
+  "subject": {
+    "entity": "minecraft:pig"
+  },
+  "components": [
+    {
+      "item": "minecraft:furnace"
+    },
+    {
+      "item": "thaumiclegacy:shard_fire"
+    },
+    {
+      "item": "thaumiclegacy:shard_entropy"
+    },
+    {
+      "item": "thaumiclegacy:shard_earth"
+    }
+  ],
+  "aspects": [
+    [
+      "terra",
+      8
+    ],
+    [
+      "fames",
+      8
+    ],
+    [
+      "metallum",
+      16
+    ],
+    [
+      "ignis",
+      8
+    ]
+  ],
+  "instability": 4,
+  "result": {
+    "entity": "horizonslegacy:ore_boar"
+  }
+}

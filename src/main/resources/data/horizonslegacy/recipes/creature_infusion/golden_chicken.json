@@ -1,0 +1,39 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "chickenInfusion",
+  "subject": {
+    "entity": "minecraft:chicken"
+  },
+  "components": [
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "thaumiclegacy:alchemical_construct"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "thaumiclegacy:crucible"
+    }
+  ],
+  "aspects": [
+    [
+      "lucrum",
+      8
+    ],
+    [
+      "metallum",
+      8
+    ],
+    [
+      "fabrico",
+      16
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "entity": "horizonslegacy:golden_chicken"
+  }
+}

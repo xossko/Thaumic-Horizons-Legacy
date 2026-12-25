@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "horizonslegacy:block/vortex_attenuator"
+    },
+    "facing=down": {
+      "model": "horizonslegacy:block/vortex_attenuator",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "horizonslegacy:block/vortex_attenuator",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "horizonslegacy:block/vortex_attenuator",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "horizonslegacy:block/vortex_attenuator",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east": {
+      "model": "horizonslegacy:block/vortex_attenuator",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

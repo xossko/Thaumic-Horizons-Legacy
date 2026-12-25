@@ -1,0 +1,39 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "dogInfusion",
+  "subject": {
+    "entity": "minecraft:wolf"
+  },
+  "components": [
+    {
+      "item": "minecraft:lava_bucket"
+    },
+    {
+      "tag": "forge:rods/blaze"
+    },
+    {
+      "item": "thaumiclegacy:shard_fire"
+    },
+    {
+      "tag": "forge:rods/blaze"
+    }
+  ],
+  "aspects": [
+    [
+      "ignis",
+      24
+    ],
+    [
+      "telum",
+      8
+    ],
+    [
+      "bestia",
+      8
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "entity": "horizonslegacy:nether_hound"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "type": "thaumiclegacy:arcane",
+  "research": "planarTheory",
+  "aspects": {
+    "ignis": 50,
+    "aqua": 50,
+    "ordo": 50,
+    "perditio": 50,
+    "terra": 50,
+    "aer": 50
+  },
+  "recipe": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "VEV",
+      "EPE",
+      "VEV"
+    ],
+    "key": {
+      "V": {
+        "tag": "thaumiclegacy:void_metal"
+      },
+      "E": {
+        "item": "thaumiclegacy:wisp_essence"
+      },
+      "P": {
+        "tag": "forge:ender_pearls"
+      }
+    },
+    "result": {
+      "item": "horizonslegacy:planar_conduit",
+      "count": 1
+    }
+  }
+}

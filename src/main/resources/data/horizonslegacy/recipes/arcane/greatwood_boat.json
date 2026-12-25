@@ -1,0 +1,26 @@
+{
+  "type": "thaumiclegacy:arcane",
+  "research": "greatwoodBoat",
+  "aspects": {
+    "ordo": 5,
+    "terra": 5,
+    "aqua": 5
+  },
+  "recipe": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "G G",
+      "GGG"
+    ],
+    "key": {
+      "G": {
+        "item": "thaumiclegacy:greatwood_log"
+      }
+    },
+    "result": {
+      "item": "horizonslegacy:greatwood_boat",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "type": "horizonslegacy:self_infusion",
+  "research": "selfInfusion",
+  "components": [
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "minecraft:glistering_melon_slice"
+    },
+    {
+      "item": "minecraft:glistering_melon_slice"
+    },
+    {
+      "item": "thaumiclegacy:zombie_brain"
+    },
+    {
+      "item": "minecraft:glistering_melon_slice"
+    },
+    {
+      "item": "minecraft:glistering_melon_slice"
+    }
+  ],
+  "aspects": [
+    [
+      "sano",
+      32
+    ],
+    [
+      "victus",
+      64
+    ],
+    [
+      "cognitio",
+      32
+    ]
+  ],
+  "instability": 5,
+  "result": {
+    "trait": "awakened_blood"
+  }
+}

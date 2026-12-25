@@ -1,0 +1,46 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "vortexStabilizer",
+  "central": [
+    {
+      "item": "thaumiclegacy:node_stabilizer"
+    }
+  ],
+  "components": [
+    {
+      "item": "horizonslegacy:planar_conduit"
+    },
+    {
+      "tag": "thaumiclegacy:thaumium"
+    },
+    {
+      "tag": "thaumiclegacy:amber"
+    },
+    {
+      "tag": "thaumiclegacy:thaumium"
+    }
+  ],
+  "aspects": [
+    [
+      "auram",
+      8
+    ],
+    [
+      "vinculum",
+      32
+    ],
+    [
+      "fames",
+      32
+    ],
+    [
+      "potentia",
+      16
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "item": "horizonslegacy:vortex_attenuator",
+    "count": 1
+  }
+}

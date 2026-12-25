@@ -1,0 +1,36 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "infusionVat",
+  "components": [
+    {
+      "item": "minecraft:glistering_melon_slice"
+    },
+    {
+      "item": "horizonslegacy:blood_syringe"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "horizonslegacy:blood_syringe"
+    }
+  ],
+  "aspects": [
+    [
+      "sano",
+      8
+    ],
+    [
+      "victus",
+      16
+    ],
+    [
+      "cognitio",
+      4
+    ]
+  ],
+  "instability": 4,
+  "result": {
+    "trait": "awakened_blood"
+  }
+}

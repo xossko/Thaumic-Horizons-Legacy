@@ -1,0 +1,80 @@
+{
+  "parent": "horizonslegacy:block/machine",
+  "loader": "forge:composite",
+  "textures": {
+    "particle": "thaumiclegacy:block/thaumiumblock"
+  },
+  "children": {
+    "base": {
+      "parent": "horizonslegacy:block/essentia_dynamo"
+    },
+    "ring": {
+      "loader": "forge:obj",
+      "model": "thaumiclegacy:textures/models/scanner.obj",
+      "mtl_override": "horizonslegacy:models/block/plain.mtl",
+      "flip_v": true,
+      "emissive_ambient": false,
+      "render_type": "minecraft:cutout",
+      "textures": {
+        "texture": "horizonslegacy:models/thaumiumring",
+        "particle": "horizonslegacy:models/thaumiumring"
+      },
+      "transform": {
+        "matrix": [
+          [
+            0.36,
+            0.0,
+            0.0,
+            0.18
+          ],
+          [
+            0.0,
+            0.36,
+            0.0,
+            -0.12
+          ],
+          [
+            0.0,
+            0.0,
+            0.36,
+            0.18
+          ]
+        ]
+      }
+    },
+    "inner": {
+      "loader": "forge:obj",
+      "model": "thaumiclegacy:textures/models/scanner.obj",
+      "mtl_override": "horizonslegacy:models/block/plain.mtl",
+      "flip_v": true,
+      "emissive_ambient": false,
+      "render_type": "minecraft:cutout",
+      "textures": {
+        "texture": "horizonslegacy:models/thaumiumring",
+        "particle": "horizonslegacy:models/thaumiumring"
+      },
+      "transform": {
+        "matrix": [
+          [
+            0.18,
+            0.0,
+            0.0,
+            0.09
+          ],
+          [
+            0.0,
+            0.36,
+            0.0,
+            -0.12
+          ],
+          [
+            0.0,
+            0.0,
+            0.18,
+            0.09
+          ]
+        ]
+      }
+    }
+  }
+}

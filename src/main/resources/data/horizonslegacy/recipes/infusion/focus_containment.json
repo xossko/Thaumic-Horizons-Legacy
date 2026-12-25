@@ -1,0 +1,54 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "focusContainment",
+  "central": [
+    {
+      "item": "thaumiclegacy:focus_portable_hole"
+    }
+  ],
+  "components": [
+    {
+      "tag": "thaumiclegacy:amber"
+    },
+    {
+      "item": "minecraft:cobweb"
+    },
+    {
+      "tag": "thaumiclegacy:amber"
+    },
+    {
+      "item": "minecraft:iron_bars"
+    },
+    {
+      "tag": "thaumiclegacy:amber"
+    },
+    {
+      "item": "minecraft:cobweb"
+    },
+    {
+      "tag": "thaumiclegacy:amber"
+    },
+    {
+      "item": "minecraft:iron_bars"
+    }
+  ],
+  "aspects": [
+    [
+      "vacuos",
+      32
+    ],
+    [
+      "vinculum",
+      32
+    ],
+    [
+      "iter",
+      8
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "item": "horizonslegacy:focus_containment",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "portability",
+  "components": [
+    {
+      "item": "thaumiclegacy:warded_jar"
+    },
+    {
+      "tag": "forge:ender_pearls"
+    }
+  ],
+  "aspects": [
+    [
+      "vacuos",
+      16
+    ],
+    [
+      "vinculum",
+      16
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "trait": "portability"
+  }
+}

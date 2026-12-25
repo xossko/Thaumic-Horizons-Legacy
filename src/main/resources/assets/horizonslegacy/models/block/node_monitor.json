@@ -1,0 +1,77 @@
+{
+  "parent": "horizonslegacy:block/machine",
+  "loader": "forge:composite",
+  "textures": {
+    "particle": "minecraft:block/gold_block"
+  },
+  "children": {
+    "frame": {
+      "loader": "forge:obj",
+      "model": "thaumiclegacy:textures/models/scanner.obj",
+      "mtl_override": "horizonslegacy:models/block/plain.mtl",
+      "flip_v": true,
+      "emissive_ambient": false,
+      "render_type": "minecraft:cutout",
+      "textures": {
+        "texture": "horizonslegacy:models/nodemon",
+        "particle": "horizonslegacy:models/nodemon"
+      },
+      "transform": {
+        "matrix": [
+          [
+            0.4,
+            0.0,
+            0.0,
+            0.2
+          ],
+          [
+            0.0,
+            0.4,
+            0.0,
+            -0.12
+          ],
+          [
+            0.0,
+            0.0,
+            0.4,
+            0.2
+          ]
+        ]
+      }
+    },
+    "screen": {
+      "loader": "forge:obj",
+      "model": "horizonslegacy:models/block/hexagon.obj",
+      "mtl_override": "horizonslegacy:models/block/plain.mtl",
+      "flip_v": true,
+      "emissive_ambient": false,
+      "render_type": "minecraft:translucent",
+      "textures": {
+        "texture": "horizonslegacy:models/nodemonscreen",
+        "particle": "horizonslegacy:models/nodemonscreen"
+      },
+      "transform": {
+        "matrix": [
+          [
+            0.4,
+            0.0,
+            0.0,
+            0.2
+          ],
+          [
+            0.0,
+            0.4,
+            0.0,
+            -0.12
+          ],
+          [
+            0.0,
+            0.0,
+            0.4,
+            0.2
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "lensOrderEntropy",
+  "central": [
+    {
+      "tag": "forge:glass_panes/colorless"
+    }
+  ],
+  "components": [
+    {
+      "tag": "thaumiclegacy:scribing_tools"
+    },
+    {
+      "item": "thaumiclegacy:shard_entropy"
+    },
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "thaumiclegacy:shard_order"
+    }
+  ],
+  "aspects": [
+    [
+      "sensus",
+      24
+    ],
+    [
+      "cognitio",
+      12
+    ],
+    [
+      "praecantatio",
+      12
+    ]
+  ],
+  "instability": 1,
+  "result": {
+    "item": "horizonslegacy:scholars_lens",
+    "count": 1
+  }
+}

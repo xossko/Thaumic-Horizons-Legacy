@@ -1,0 +1,33 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "infusionVat",
+  "components": [
+    {
+      "tag": "forge:leather"
+    },
+    {
+      "tag": "forge:gems/diamond"
+    },
+    {
+      "tag": "forge:gems/diamond"
+    }
+  ],
+  "aspects": [
+    [
+      "tutamen",
+      16
+    ],
+    [
+      "vitreus",
+      16
+    ],
+    [
+      "bestia",
+      8
+    ]
+  ],
+  "instability": 4,
+  "result": {
+    "trait": "diamondflesh"
+  }
+}

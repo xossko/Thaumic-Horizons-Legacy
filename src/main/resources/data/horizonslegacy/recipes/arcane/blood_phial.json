@@ -1,0 +1,37 @@
+{
+  "type": "thaumiclegacy:arcane",
+  "research": "blastPhial",
+  "aspects": {
+    "ignis": 1,
+    "aqua": 1,
+    "perditio": 1
+  },
+  "recipe": {
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+      {
+        "item": "thaumiclegacy:phial"
+      },
+      {
+        "item": "thaumiclegacy:phial"
+      },
+      {
+        "tag": "forge:gunpowder"
+      },
+      {
+        "item": "thaumiclegacy:phial"
+      },
+      {
+        "item": "thaumiclegacy:phial"
+      },
+      {
+        "item": "horizonslegacy:blood_syringe"
+      }
+    ],
+    "result": {
+      "item": "horizonslegacy:blood_phial",
+      "count": 4
+    }
+  }
+}

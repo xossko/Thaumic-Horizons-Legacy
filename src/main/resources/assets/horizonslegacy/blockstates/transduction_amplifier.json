@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "horizonslegacy:block/transduction_amplifier"
+    },
+    "facing=south": {
+      "model": "horizonslegacy:block/transduction_amplifier",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "horizonslegacy:block/transduction_amplifier",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "horizonslegacy:block/transduction_amplifier",
+      "y": 90
+    },
+    "facing=up": {
+      "model": "horizonslegacy:block/transduction_amplifier",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "horizonslegacy:block/transduction_amplifier",
+      "x": 90
+    }
+  }
+}

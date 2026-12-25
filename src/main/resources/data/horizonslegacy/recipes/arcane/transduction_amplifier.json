@@ -1,0 +1,39 @@
+{
+  "type": "thaumiclegacy:arcane",
+  "research": "transductionAmplifier",
+  "aspects": {
+    "aer": 10,
+    "ignis": 10,
+    "ordo": 10
+  },
+  "recipe": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      " C ",
+      "ATA",
+      "RNR"
+    ],
+    "key": {
+      "C": {
+        "item": "horizonslegacy:planar_conduit"
+      },
+      "A": {
+        "tag": "thaumiclegacy:amber"
+      },
+      "T": {
+        "item": "thaumiclegacy:node_transducer"
+      },
+      "R": {
+        "tag": "forge:storage_blocks/redstone"
+      },
+      "N": {
+        "tag": "thaumiclegacy:nitor"
+      }
+    },
+    "result": {
+      "item": "horizonslegacy:transduction_amplifier",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "thaumiclegacy:item/flat",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "layer0": "thaumiclegacy:misc/r_eldritchminor"
+  }
+}

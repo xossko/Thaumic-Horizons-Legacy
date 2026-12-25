@@ -1,0 +1,104 @@
+{
+  "sources": [
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/attenuator"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/bloodinfuser"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/corpseeffigy"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/dynamobase"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/dynamoessentiabase"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/goldring"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/injector"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/inspiratron"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/jarbrine2"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/metalspike"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/nodemon"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/nodemonscreen"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/nodemonscreenactive"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/receptacle"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/recombinator"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/soulbeacon"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/soulforge"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/soulsieve"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/syringe"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/thaumiumring"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/toothspike"
+    },
+    {
+      "type": "single",
+      "resource": "horizonslegacy:models/woodenspike"
+    },
+    {
+      "type": "single",
+      "resource": "thaumiclegacy:misc/r_eldritchminor"
+    },
+    {
+      "type": "single",
+      "resource": "thaumiclegacy:models/crystal"
+    },
+    {
+      "type": "single",
+      "resource": "thaumiclegacy:models/infuser"
+    }
+  ]
+}

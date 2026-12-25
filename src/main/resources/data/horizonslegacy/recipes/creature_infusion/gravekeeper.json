@@ -1,0 +1,39 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "catInfusion",
+  "subject": {
+    "tag": "horizonslegacy:infusion/cats"
+  },
+  "components": [
+    {
+      "tag": "forge:bones"
+    },
+    {
+      "tag": "forge:storage_blocks/gold"
+    },
+    {
+      "tag": "thaumiclegacy:amber"
+    },
+    {
+      "item": "thaumiclegacy:silverwood_log"
+    }
+  ],
+  "aspects": [
+    [
+      "ordo",
+      16
+    ],
+    [
+      "mortuus",
+      8
+    ],
+    [
+      "lux",
+      24
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "entity": "horizonslegacy:gravekeeper"
+  }
+}

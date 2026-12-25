@@ -1,0 +1,95 @@
+{
+  "parent": "horizonslegacy:item/focus_illumination_white",
+  "overrides": [
+    {
+      "predicate": {
+        "horizonslegacy:dye": 0.0525
+      },
+      "model": "horizonslegacy:item/focus_illumination_orange"
+    },
+    {
+      "predicate": {
+        "horizonslegacy:dye": 0.115
+      },
+      "model": "horizonslegacy:item/focus_illumination_magenta"
+    },
+    {
+      "predicate": {
+        "horizonslegacy:dye": 0.1775
+      },
+      "model": "horizonslegacy:item/focus_illumination_light_blue"
+    },
+    {
+      "predicate": {
+        "horizonslegacy:dye": 0.24
+      },
+      "model": "horizonslegacy:item/focus_illumination_yellow"
+    },
+    {
+      "predicate": {
+        "horizonslegacy:dye": 0.3025
+      },
+      "model": "horizonslegacy:item/focus_illumination_lime"
+    },
+    {
+      "predicate": {
+        "horizonslegacy:dye": 0.365
+      },
+      "model": "horizonslegacy:item/focus_illumination_pink"
+    },
+    {
+      "predicate": {
+        "horizonslegacy:dye": 0.4275
+      },
+      "model": "horizonslegacy:item/focus_illumination_gray"
+    },
+    {
+      "predicate": {
+        "horizonslegacy:dye": 0.49
+      },
+      "model": "horizonslegacy:item/focus_illumination_light_gray"
+    },
+    {
+      "predicate": {
+        "horizonslegacy:dye": 0.5525
+      },
+      "model": "horizonslegacy:item/focus_illumination_cyan"
+    },
+    {
+      "predicate": {
+        "horizonslegacy:dye": 0.615
+      },
+      "model": "horizonslegacy:item/focus_illumination_purple"
+    },
+    {
+      "predicate": {
+        "horizonslegacy:dye": 0.6775
+      },
+      "model": "horizonslegacy:item/focus_illumination_blue"
+    },
+    {
+      "predicate": {
+        "horizonslegacy:dye": 0.74
+      },
+      "model": "horizonslegacy:item/focus_illumination_brown"
+    },
+    {
+      "predicate": {
+        "horizonslegacy:dye": 0.8025
+      },
+      "model": "horizonslegacy:item/focus_illumination_green"
+    },
+    {
+      "predicate": {
+        "horizonslegacy:dye": 0.865
+      },
+      "model": "horizonslegacy:item/focus_illumination_red"
+    },
+    {
+      "predicate": {
+        "horizonslegacy:dye": 0.9275
+      },
+      "model": "horizonslegacy:item/focus_illumination_black"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "horizonslegacy:block/planar_portal_x"
+    },
+    "axis=z": {
+      "model": "horizonslegacy:block/planar_portal_z"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "catInfusion",
+  "subject": {
+    "tag": "horizonslegacy:infusion/cats"
+  },
+  "components": [
+    {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:potion",
+      "nbt": {
+        "Potion": "minecraft:strong_strength"
+      }
+    },
+    {
+      "item": "minecraft:saddle"
+    }
+  ],
+  "aspects": [
+    [
+      "bestia",
+      8
+    ],
+    [
+      "telum",
+      8
+    ]
+  ],
+  "instability": 2,
+  "result": {
+    "entity": "horizonslegacy:guardian_panther"
+  }
+}

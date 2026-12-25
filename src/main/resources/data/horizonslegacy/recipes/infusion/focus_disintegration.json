@@ -1,0 +1,46 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "focusDisintegration",
+  "central": [
+    {
+      "item": "thaumiclegacy:focus_excavation"
+    }
+  ],
+  "components": [
+    {
+      "item": "thaumiclegacy:bucket_death"
+    },
+    {
+      "tag": "thaumiclegacy:primal_charm"
+    },
+    {
+      "item": "thaumiclegacy:bucket_death"
+    },
+    {
+      "tag": "thaumiclegacy:alumentum"
+    }
+  ],
+  "aspects": [
+    [
+      "perditio",
+      32
+    ],
+    [
+      "praecantatio",
+      24
+    ],
+    [
+      "vitreus",
+      32
+    ],
+    [
+      "permutatio",
+      16
+    ]
+  ],
+  "instability": 7,
+  "result": {
+    "item": "horizonslegacy:focus_disintegration",
+    "count": 1
+  }
+}

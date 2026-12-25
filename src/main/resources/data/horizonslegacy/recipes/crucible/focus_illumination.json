@@ -1,0 +1,18 @@
+{
+  "type": "thaumiclegacy:crucible",
+  "research": "focusIllumination",
+  "catalyst": [
+    {
+      "item": "minecraft:glowstone"
+    }
+  ],
+  "aspects": {
+    "lux": 12,
+    "potentia": 8,
+    "ignis": 8
+  },
+  "result": {
+    "item": "horizonslegacy:focus_illumination",
+    "count": 1
+  }
+}

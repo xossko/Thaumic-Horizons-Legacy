@@ -1,0 +1,49 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "planarKeystone",
+  "central": [
+    {
+      "tag": "forge:gems/diamond"
+    }
+  ],
+  "components": [
+    {
+      "tag": "thaumiclegacy:quicksilver"
+    },
+    {
+      "item": "thaumiclegacy:shard_balanced"
+    },
+    {
+      "tag": "thaumiclegacy:quicksilver"
+    },
+    {
+      "item": "thaumiclegacy:shard_balanced"
+    }
+  ],
+  "aspects": [
+    [
+      "iter",
+      24
+    ],
+    [
+      "vacuos",
+      24
+    ],
+    [
+      "alienis",
+      12
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "item": "horizonslegacy:planar_keystone",
+    "count": 1
+  },
+  "conditions": [
+    {
+      "type": "horizonslegacy:config",
+      "option": "planar.pocket_planes",
+      "value": true
+    }
+  ]
+}

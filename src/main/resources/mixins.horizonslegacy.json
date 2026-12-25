@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "horizonslegacy.focus.client.mixin",
+  "plugin": "horizonslegacy.focus.client.LensMixins",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "CameraMixin",
+    "EntityRendererMixin",
+    "LevelRendererMixin",
+    "RenderChunkRegionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

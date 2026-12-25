@@ -1,0 +1,65 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "planarKeystone",
+  "central": [
+    {
+      "item": "horizonslegacy:planar_conduit"
+    }
+  ],
+  "components": [
+    {
+      "tag": "forge:ingots/gold"
+    },
+    {
+      "tag": "thaumiclegacy:void_metal"
+    },
+    {
+      "tag": "forge:ingots/gold"
+    },
+    {
+      "tag": "thaumiclegacy:void_metal"
+    },
+    {
+      "tag": "forge:ingots/gold"
+    },
+    {
+      "tag": "thaumiclegacy:void_metal"
+    },
+    {
+      "tag": "forge:ingots/gold"
+    },
+    {
+      "tag": "thaumiclegacy:void_metal"
+    }
+  ],
+  "aspects": [
+    [
+      "vacuos",
+      32
+    ],
+    [
+      "iter",
+      24
+    ],
+    [
+      "machina",
+      24
+    ],
+    [
+      "alienis",
+      24
+    ]
+  ],
+  "instability": 8,
+  "result": {
+    "item": "horizonslegacy:keystone_receptacle",
+    "count": 1
+  },
+  "conditions": [
+    {
+      "type": "horizonslegacy:config",
+      "option": "planar.pocket_planes",
+      "value": true
+    }
+  ]
+}

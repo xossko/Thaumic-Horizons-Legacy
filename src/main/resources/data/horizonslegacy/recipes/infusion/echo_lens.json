@@ -1,0 +1,42 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "lensWater",
+  "central": [
+    {
+      "tag": "forge:glass_panes/colorless"
+    }
+  ],
+  "components": [
+    {
+      "item": "thaumiclegacy:arcane_ear"
+    },
+    {
+      "item": "thaumiclegacy:shard_water"
+    },
+    {
+      "item": "minecraft:note_block"
+    },
+    {
+      "item": "thaumiclegacy:shard_water"
+    }
+  ],
+  "aspects": [
+    [
+      "sensus",
+      24
+    ],
+    [
+      "permutatio",
+      12
+    ],
+    [
+      "aqua",
+      12
+    ]
+  ],
+  "instability": 1,
+  "result": {
+    "item": "horizonslegacy:echo_lens",
+    "count": 1
+  }
+}

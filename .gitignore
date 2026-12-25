@@ -1,0 +1,10 @@
+.gradle/
+build/
+out/
+bin/
+run/
+*.iml
+.idea/
+.vscode/
+# the other mods' jars are your own downloads
+libs/*.jar

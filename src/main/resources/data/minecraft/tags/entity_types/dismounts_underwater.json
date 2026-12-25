@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "horizonslegacy:endersteed",
+    "horizonslegacy:nightmare",
+    "horizonslegacy:undead_horse",
+    "horizonslegacy:ore_boar",
+    "horizonslegacy:taintfeeder",
+    "horizonslegacy:scholars_chicken",
+    "horizonslegacy:golden_chicken"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "east": "horizonslegacy:block/gateway_bottomleft",
+    "west": "horizonslegacy:block/gateway_bottomright",
+    "north": "thaumiclegacy:block/es_1",
+    "south": "thaumiclegacy:block/es_1",
+    "down": "thaumiclegacy:block/es_1",
+    "up": "minecraft:block/lapis_block",
+    "particle": "thaumiclegacy:block/es_1"
+  }
+}

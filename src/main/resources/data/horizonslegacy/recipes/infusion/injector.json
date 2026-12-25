@@ -1,0 +1,42 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "injector",
+  "central": [
+    {
+      "item": "thaumiclegacy:bone_bow"
+    }
+  ],
+  "components": [
+    {
+      "item": "thaumiclegacy:greatwood_planks"
+    },
+    {
+      "tag": "forge:feathers"
+    },
+    {
+      "tag": "thaumiclegacy:thaumium"
+    },
+    {
+      "item": "thaumiclegacy:shard_air"
+    }
+  ],
+  "aspects": [
+    [
+      "telum",
+      8
+    ],
+    [
+      "machina",
+      8
+    ],
+    [
+      "volatus",
+      8
+    ]
+  ],
+  "instability": 2,
+  "result": {
+    "item": "horizonslegacy:injector",
+    "count": 1
+  }
+}

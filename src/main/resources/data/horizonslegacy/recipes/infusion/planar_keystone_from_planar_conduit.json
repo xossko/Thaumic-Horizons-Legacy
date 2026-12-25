@@ -1,0 +1,61 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "pocketPlane",
+  "central": [
+    {
+      "item": "horizonslegacy:planar_conduit"
+    }
+  ],
+  "components": [
+    {
+      "tag": "forge:gems/quartz"
+    },
+    {
+      "item": "thaumiclegacy:shard_balanced"
+    },
+    {
+      "tag": "forge:gems/quartz"
+    },
+    {
+      "item": "thaumiclegacy:shard_balanced"
+    },
+    {
+      "tag": "forge:gems/quartz"
+    },
+    {
+      "item": "thaumiclegacy:shard_balanced"
+    },
+    {
+      "tag": "forge:gems/quartz"
+    },
+    {
+      "item": "thaumiclegacy:shard_balanced"
+    }
+  ],
+  "aspects": [
+    [
+      "iter",
+      32
+    ],
+    [
+      "vacuos",
+      32
+    ],
+    [
+      "permutatio",
+      16
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "item": "horizonslegacy:planar_keystone",
+    "count": 1
+  },
+  "conditions": [
+    {
+      "type": "horizonslegacy:config",
+      "option": "planar.pocket_planes",
+      "value": true
+    }
+  ]
+}

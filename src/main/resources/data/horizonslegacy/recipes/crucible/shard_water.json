@@ -1,0 +1,17 @@
+{
+  "type": "thaumiclegacy:crucible",
+  "research": "shardTrans",
+  "catalyst": [
+    {
+      "item": "thaumiclegacy:shard_balanced"
+    }
+  ],
+  "aspects": {
+    "aqua": 2,
+    "permutatio": 1
+  },
+  "result": {
+    "item": "thaumiclegacy:shard_water",
+    "count": 1
+  }
+}

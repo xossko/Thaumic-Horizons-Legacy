@@ -1,0 +1,46 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "essentiaInjection",
+  "central": [
+    {
+      "item": "thaumiclegacy:crucible"
+    }
+  ],
+  "components": [
+    {
+      "item": "minecraft:comparator"
+    },
+    {
+      "item": "thaumiclegacy:alchemical_construct"
+    },
+    {
+      "item": "thaumiclegacy:tube_buffer"
+    },
+    {
+      "item": "thaumiclegacy:alchemical_construct"
+    }
+  ],
+  "aspects": [
+    [
+      "humanus",
+      8
+    ],
+    [
+      "permutatio",
+      8
+    ],
+    [
+      "victus",
+      16
+    ],
+    [
+      "praecantatio",
+      16
+    ]
+  ],
+  "instability": 4,
+  "result": {
+    "item": "horizonslegacy:seroconverter",
+    "count": 1
+  }
+}

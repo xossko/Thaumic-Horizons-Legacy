@@ -1,0 +1,145 @@
+{
+  "entities": [
+    {
+      "entity": "horizonslegacy:chromatic_sheep",
+      "aspects": {
+        "bestia": 2,
+        "terra": 2,
+        "sensus": 2,
+        "permutatio": 2
+      }
+    },
+    {
+      "entity": "horizonslegacy:self_shearing_sheep",
+      "aspects": {
+        "bestia": 2,
+        "terra": 2,
+        "instrumentum": 2,
+        "pannus": 2
+      }
+    },
+    {
+      "entity": "horizonslegacy:guardian_panther",
+      "aspects": {
+        "bestia": 4,
+        "telum": 4,
+        "perditio": 4
+      }
+    },
+    {
+      "entity": "horizonslegacy:familiar",
+      "aspects": {
+        "bestia": 3,
+        "praecantatio": 3,
+        "auram": 3
+      }
+    },
+    {
+      "entity": "horizonslegacy:gravekeeper",
+      "aspects": {
+        "bestia": 3,
+        "mortuus": 3,
+        "ordo": 3
+      }
+    },
+    {
+      "entity": "horizonslegacy:chocolate_cow",
+      "aspects": {
+        "bestia": 3,
+        "terra": 3,
+        "sensus": 3
+      }
+    },
+    {
+      "entity": "horizonslegacy:scholars_chicken",
+      "aspects": {
+        "bestia": 2,
+        "volatus": 2,
+        "aer": 1,
+        "tenebrae": 2,
+        "cognitio": 2
+      }
+    },
+    {
+      "entity": "horizonslegacy:golden_chicken",
+      "aspects": {
+        "bestia": 2,
+        "volatus": 2,
+        "aer": 1,
+        "lucrum": 3
+      }
+    },
+    {
+      "entity": "horizonslegacy:ore_boar",
+      "aspects": {
+        "bestia": 2,
+        "terra": 2,
+        "metallum": 4
+      }
+    },
+    {
+      "entity": "horizonslegacy:taintfeeder",
+      "aspects": {
+        "bestia": 2,
+        "terra": 2,
+        "sano": 2,
+        "ordo": 2
+      }
+    },
+    {
+      "entity": "horizonslegacy:seawolf",
+      "aspects": {
+        "bestia": 3,
+        "terra": 3,
+        "aqua": 3
+      }
+    },
+    {
+      "entity": "horizonslegacy:lunar_wolf",
+      "aspects": {
+        "bestia": 3,
+        "terra": 3,
+        "praecantatio": 3
+      }
+    },
+    {
+      "entity": "horizonslegacy:nether_hound",
+      "aspects": {
+        "bestia": 3,
+        "terra": 3,
+        "ignis": 3
+      }
+    },
+    {
+      "entity": "horizonslegacy:animated_golem",
+      "aspects": {
+        "aer": 2,
+        "terra": 2,
+        "praecantatio": 2
+      }
+    },
+    {
+      "entity": "horizonslegacy:endersteed",
+      "aspects": {
+        "bestia": 3,
+        "alienis": 4
+      }
+    },
+    {
+      "entity": "horizonslegacy:nightmare",
+      "aspects": {
+        "bestia": 3,
+        "alienis": 4,
+        "ignis": 4,
+        "iter": 4
+      }
+    },
+    {
+      "entity": "horizonslegacy:sheeder",
+      "aspects": {
+        "bestia": 3,
+        "pannus": 4
+      }
+    }
+  ]
+}

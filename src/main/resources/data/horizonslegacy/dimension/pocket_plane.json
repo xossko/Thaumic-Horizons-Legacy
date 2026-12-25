@@ -1,0 +1,21 @@
+{
+  "type": "horizonslegacy:pocket_plane",
+  "generator": {
+    "type": "horizonslegacy:pocket_planes",
+    "biome_source": {
+      "type": "horizonslegacy:pocket_planes",
+      "between": "horizonslegacy:pocket_plane",
+      "climates": {
+        "tainted": "thaumiclegacy:tainted_land",
+        "eerie": "thaumiclegacy:eerie",
+        "magical": "thaumiclegacy:magical_forest",
+        "desert": "minecraft:desert",
+        "savanna": "minecraft:savanna",
+        "jungle": "minecraft:jungle",
+        "plains": "minecraft:plains",
+        "forest": "minecraft:forest",
+        "snowy": "minecraft:snowy_plains"
+      }
+    }
+  }
+}

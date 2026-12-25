@@ -1,0 +1,39 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "sheederInfusion",
+  "subject": {
+    "entity": "minecraft:sheep"
+  },
+  "components": [
+    {
+      "item": "minecraft:cobweb"
+    },
+    {
+      "item": "minecraft:spider_eye"
+    },
+    {
+      "item": "minecraft:cobweb"
+    },
+    {
+      "item": "minecraft:spider_eye"
+    }
+  ],
+  "aspects": [
+    [
+      "pannus",
+      32
+    ],
+    [
+      "permutatio",
+      8
+    ],
+    [
+      "venenum",
+      8
+    ]
+  ],
+  "instability": 5,
+  "result": {
+    "entity": "horizonslegacy:sheeder"
+  }
+}

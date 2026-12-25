@@ -1,0 +1,52 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "cloneSelf",
+  "central": [
+    {
+      "item": "thaumiclegacy:primordial_pearl"
+    }
+  ],
+  "components": [
+    {
+      "item": "thaumiclegacy:warded_jar"
+    },
+    {
+      "tag": "thaumiclegacy:void_metal"
+    },
+    {
+      "item": "minecraft:ender_eye"
+    },
+    {
+      "item": "minecraft:beacon"
+    },
+    {
+      "item": "minecraft:ender_eye"
+    },
+    {
+      "tag": "thaumiclegacy:void_metal"
+    }
+  ],
+  "aspects": [
+    [
+      "spiritus",
+      16
+    ],
+    [
+      "vinculum",
+      32
+    ],
+    [
+      "iter",
+      32
+    ],
+    [
+      "mortuus",
+      32
+    ]
+  ],
+  "instability": 8,
+  "result": {
+    "item": "horizonslegacy:soul_beacon",
+    "count": 1
+  }
+}

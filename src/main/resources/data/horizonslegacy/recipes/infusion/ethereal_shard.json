@@ -1,0 +1,42 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "etherealShard",
+  "central": [
+    {
+      "item": "thaumiclegacy:shard_balanced"
+    }
+  ],
+  "components": [
+    {
+      "tag": "thaumiclegacy:nitor"
+    },
+    {
+      "tag": "thaumiclegacy:nitor"
+    },
+    {
+      "tag": "thaumiclegacy:nitor"
+    },
+    {
+      "tag": "thaumiclegacy:nitor"
+    }
+  ],
+  "aspects": [
+    [
+      "auram",
+      8
+    ],
+    [
+      "potentia",
+      32
+    ],
+    [
+      "vacuos",
+      32
+    ]
+  ],
+  "instability": 7,
+  "result": {
+    "item": "horizonslegacy:ethereal_shard",
+    "count": 1
+  }
+}

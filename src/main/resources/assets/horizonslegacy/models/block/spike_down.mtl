@@ -1,0 +1,36 @@
+newmtl side_1
+Kd 1.000 1.000 1.000
+map_Kd #texture
+
+newmtl side_2
+Kd 0.400 0.400 0.400
+map_Kd #texture
+
+newmtl side_3
+Kd 0.519 0.519 0.519
+map_Kd #texture
+
+newmtl side_4
+Kd 0.440 0.440 0.440
+map_Kd #texture
+
+newmtl side_5
+Kd 0.400 0.400 0.400
+map_Kd #texture
+
+newmtl side_6
+Kd 0.519 0.519 0.519
+map_Kd #texture
+
+newmtl side_7
+Kd 0.440 0.440 0.440
+map_Kd #texture
+
+newmtl side_8
+Kd 0.400 0.400 0.400
+map_Kd #texture
+
+newmtl side_9
+Kd 0.497 0.497 0.497
+map_Kd #texture
+

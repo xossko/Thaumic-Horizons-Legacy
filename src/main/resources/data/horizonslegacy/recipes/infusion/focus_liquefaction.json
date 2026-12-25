@@ -1,0 +1,39 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "focusLiquefaction",
+  "central": [
+    {
+      "tag": "forge:gems/diamond"
+    }
+  ],
+  "components": [
+    {
+      "item": "thaumiclegacy:focus_fire"
+    },
+    {
+      "tag": "thaumiclegacy:salis_mundus"
+    },
+    {
+      "item": "thaumiclegacy:focus_excavation"
+    }
+  ],
+  "aspects": [
+    [
+      "ignis",
+      12
+    ],
+    [
+      "metallum",
+      8
+    ],
+    [
+      "permutatio",
+      4
+    ]
+  ],
+  "instability": 3,
+  "result": {
+    "item": "horizonslegacy:focus_liquefaction",
+    "count": 1
+  }
+}

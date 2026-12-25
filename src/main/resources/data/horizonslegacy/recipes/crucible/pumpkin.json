@@ -1,0 +1,18 @@
+{
+  "type": "thaumiclegacy:crucible",
+  "research": "alcheponics",
+  "catalyst": [
+    {
+      "item": "minecraft:pumpkin_seeds"
+    }
+  ],
+  "aspects": {
+    "lux": 3,
+    "terra": 3,
+    "aqua": 3
+  },
+  "result": {
+    "item": "minecraft:pumpkin",
+    "count": 1
+  }
+}

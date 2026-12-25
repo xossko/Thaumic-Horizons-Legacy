@@ -1,0 +1,9 @@
+{
+  "categories": [
+    {
+      "key": "ThaumicHorizons",
+      "icon": "horizonslegacy:textures/misc/vat.png",
+      "background": "thaumiclegacy:textures/gui/gui_researchback.png"
+    }
+  ]
+}

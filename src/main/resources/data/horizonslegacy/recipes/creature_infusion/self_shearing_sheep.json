@@ -1,0 +1,29 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "sheepInfusion",
+  "subject": {
+    "entity": "minecraft:sheep"
+  },
+  "components": [
+    {
+      "tag": "forge:shears"
+    },
+    {
+      "item": "minecraft:comparator"
+    }
+  ],
+  "aspects": [
+    [
+      "instrumentum",
+      8
+    ],
+    [
+      "pannus",
+      4
+    ]
+  ],
+  "instability": 2,
+  "result": {
+    "entity": "horizonslegacy:self_shearing_sheep"
+  }
+}

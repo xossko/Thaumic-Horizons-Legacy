@@ -1,0 +1,19 @@
+{
+  "values": [
+    "minecraft:cake",
+    "#minecraft:candle_cakes",
+    "minecraft:cactus",
+    "minecraft:cobweb",
+    "#minecraft:ice",
+    "#minecraft:leaves",
+    "#forge:glass",
+    {
+      "id": "thaumiclegacy:amber_block",
+      "required": false
+    },
+    {
+      "id": "thaumiclegacy:amber_bricks",
+      "required": false
+    }
+  ]
+}

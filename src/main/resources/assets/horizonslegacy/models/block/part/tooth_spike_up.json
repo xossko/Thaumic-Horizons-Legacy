@@ -1,0 +1,37 @@
+{
+  "loader": "forge:obj",
+  "model": "horizonslegacy:models/block/spike.obj",
+  "mtl_override": "horizonslegacy:models/block/spike_up.mtl",
+  "flip_v": true,
+  "emissive_ambient": false,
+  "render_type": "minecraft:solid",
+  "textures": {
+    "texture": "horizonslegacy:models/toothspike",
+    "particle": "horizonslegacy:block/bone_mass"
+  },
+  "transform": {
+    "matrix": [
+      [
+        0.35,
+        0.0,
+        0.0,
+        0.175
+      ],
+      [
+        0.0,
+        0.35,
+        0.0,
+        -0.3325
+      ],
+      [
+        0.0,
+        0.0,
+        0.35,
+        0.175
+      ]
+    ]
+  },
+  "parent": "horizonslegacy:block/machine",
+  "ambientocclusion": false,
+  "shade_quads": false
+}

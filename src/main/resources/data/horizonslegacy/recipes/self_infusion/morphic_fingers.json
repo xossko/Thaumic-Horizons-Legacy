@@ -1,0 +1,40 @@
+{
+  "type": "horizonslegacy:self_infusion",
+  "research": "morphicFingers",
+  "components": [
+    {
+      "item": "thaumiclegacy:arcane_workbench"
+    },
+    {
+      "tag": "thaumiclegacy:void_metal"
+    },
+    {
+      "item": "thaumiclegacy:shard_balanced"
+    },
+    {
+      "tag": "thaumiclegacy:void_metal"
+    }
+  ],
+  "aspects": [
+    [
+      "instrumentum",
+      32
+    ],
+    [
+      "fabrico",
+      32
+    ],
+    [
+      "humanus",
+      32
+    ],
+    [
+      "permutatio",
+      16
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "trait": "morphic_fingers"
+  }
+}

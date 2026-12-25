@@ -1,0 +1,46 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "soulKnowledge",
+  "central": [
+    {
+      "item": "thaumiclegacy:brain_jar"
+    }
+  ],
+  "components": [
+    {
+      "tag": "thaumiclegacy:scribing_tools"
+    },
+    {
+      "tag": "thaumiclegacy:thaumium"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "tag": "thaumiclegacy:thaumium"
+    }
+  ],
+  "aspects": [
+    [
+      "sano",
+      8
+    ],
+    [
+      "cognitio",
+      16
+    ],
+    [
+      "ordo",
+      8
+    ],
+    [
+      "spiritus",
+      8
+    ]
+  ],
+  "instability": 5,
+  "result": {
+    "item": "horizonslegacy:inspiratron",
+    "count": 1
+  }
+}

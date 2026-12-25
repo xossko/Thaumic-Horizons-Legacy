@@ -1,0 +1,69 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "dogInfusion",
+  "subject": {
+    "entity": "minecraft:wolf"
+  },
+  "components": [
+    [
+      {
+        "item": "minecraft:cod"
+      },
+      {
+        "item": "minecraft:salmon"
+      },
+      {
+        "item": "minecraft:tropical_fish"
+      },
+      {
+        "item": "minecraft:pufferfish"
+      }
+    ],
+    {
+      "item": "thaumiclegacy:shard_water"
+    },
+    [
+      {
+        "item": "minecraft:cod"
+      },
+      {
+        "item": "minecraft:salmon"
+      },
+      {
+        "item": "minecraft:tropical_fish"
+      },
+      {
+        "item": "minecraft:pufferfish"
+      }
+    ],
+    {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:potion",
+      "nbt": {
+        "Potion": "minecraft:long_water_breathing"
+      }
+    }
+  ],
+  "aspects": [
+    [
+      "aqua",
+      8
+    ],
+    [
+      "aer",
+      8
+    ],
+    [
+      "permutatio",
+      4
+    ],
+    [
+      "motus",
+      8
+    ]
+  ],
+  "instability": 2,
+  "result": {
+    "entity": "horizonslegacy:seawolf"
+  }
+}

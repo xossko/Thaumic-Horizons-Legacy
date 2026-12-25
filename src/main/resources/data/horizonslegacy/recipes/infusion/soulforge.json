@@ -1,0 +1,56 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "soulAssembler",
+  "central": [
+    {
+      "item": "thaumiclegacy:warded_jar"
+    }
+  ],
+  "components": [
+    {
+      "item": "thaumiclegacy:brain_jar"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "thaumiclegacy:filter"
+    },
+    {
+      "item": "thaumiclegacy:brain_jar"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "thaumiclegacy:filter"
+    }
+  ],
+  "aspects": [
+    [
+      "spiritus",
+      16
+    ],
+    [
+      "fabrico",
+      16
+    ],
+    [
+      "permutatio",
+      16
+    ],
+    [
+      "cognitio",
+      32
+    ],
+    [
+      "sano",
+      16
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "item": "horizonslegacy:soulforge",
+    "count": 1
+  }
+}

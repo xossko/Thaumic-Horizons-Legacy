@@ -1,0 +1,46 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "infusionVat",
+  "central": [
+    {
+      "item": "thaumiclegacy:infusion_matrix"
+    }
+  ],
+  "components": [
+    {
+      "tag": "thaumiclegacy:salis_mundus"
+    },
+    {
+      "item": "horizonslegacy:blood_syringe"
+    },
+    {
+      "tag": "thaumiclegacy:salis_mundus"
+    },
+    {
+      "item": "horizonslegacy:blood_syringe"
+    }
+  ],
+  "aspects": [
+    [
+      "victus",
+      32
+    ],
+    [
+      "fabrico",
+      32
+    ],
+    [
+      "praecantatio",
+      32
+    ],
+    [
+      "bestia",
+      32
+    ]
+  ],
+  "instability": 10,
+  "result": {
+    "item": "horizonslegacy:modified_runic_matrix",
+    "count": 1
+  }
+}

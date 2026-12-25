@@ -1,0 +1,32 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "sheepInfusion",
+  "subject": {
+    "entity": "minecraft:sheep"
+  },
+  "components": [
+    {
+      "tag": "forge:dyes/red"
+    },
+    {
+      "tag": "thaumiclegacy:dyes/blue"
+    },
+    {
+      "tag": "forge:dyes/yellow"
+    }
+  ],
+  "aspects": [
+    [
+      "sensus",
+      8
+    ],
+    [
+      "permutatio",
+      4
+    ]
+  ],
+  "instability": 2,
+  "result": {
+    "entity": "horizonslegacy:chromatic_sheep"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "texture": "horizonslegacy:models/receptacle",
+    "particle": "horizonslegacy:block/void"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        4,
+        4
+      ],
+      "to": [
+        12,
+        12,
+        12
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            12,
+            4,
+            10,
+            2
+          ],
+          "texture": "#texture",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            8,
+            4,
+            6,
+            2
+          ],
+          "texture": "#texture",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            8,
+            0,
+            10,
+            2
+          ],
+          "texture": "#texture",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            10,
+            2,
+            12,
+            0
+          ],
+          "texture": "#texture",
+          "tintindex": 0
+        },
+        "north": {
+          "uv": [
+            10,
+            4,
+            8,
+            2
+          ],
+          "texture": "#texture",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            14,
+            4,
+            12,
+            2
+          ],
+          "texture": "#texture",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

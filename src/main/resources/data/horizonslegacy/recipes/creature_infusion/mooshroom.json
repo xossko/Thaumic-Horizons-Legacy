@@ -1,0 +1,35 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "cowInfusion",
+  "subject": {
+    "entity": "minecraft:cow"
+  },
+  "components": [
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "item": "minecraft:red_mushroom"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "item": "minecraft:red_mushroom"
+    }
+  ],
+  "aspects": [
+    [
+      "herba",
+      8
+    ],
+    [
+      "bestia",
+      4
+    ]
+  ],
+  "instability": 2,
+  "result": {
+    "entity": "minecraft:mooshroom"
+  }
+}

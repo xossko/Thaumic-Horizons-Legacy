@@ -1,0 +1,33 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "instilledLoyalty",
+  "components": [
+    {
+      "item": "minecraft:saddle"
+    },
+    {
+      "item": "thaumiclegacy:zombie_brain"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    }
+  ],
+  "aspects": [
+    [
+      "cognitio",
+      4
+    ],
+    [
+      "bestia",
+      3
+    ],
+    [
+      "permutatio",
+      3
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "trait": "instilled_loyalty"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "essentiaDynamo",
+  "central": [
+    {
+      "item": "minecraft:piston"
+    }
+  ],
+  "components": [
+    {
+      "tag": "thaumiclegacy:thaumium"
+    },
+    {
+      "item": "thaumiclegacy:alchemical_construct"
+    },
+    {
+      "item": "thaumiclegacy:greatwood_planks"
+    },
+    {
+      "tag": "thaumiclegacy:thaumium"
+    },
+    {
+      "item": "thaumiclegacy:centrifuge"
+    }
+  ],
+  "aspects": [
+    [
+      "auram",
+      4
+    ],
+    [
+      "potentia",
+      16
+    ],
+    [
+      "permutatio",
+      16
+    ],
+    [
+      "machina",
+      16
+    ],
+    [
+      "aqua",
+      32
+    ]
+  ],
+  "instability": 5,
+  "result": {
+    "item": "horizonslegacy:essentia_dynamo",
+    "count": 1
+  }
+}

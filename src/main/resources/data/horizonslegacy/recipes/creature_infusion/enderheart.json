@@ -1,0 +1,33 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "infusionVat",
+  "components": [
+    {
+      "tag": "forge:ender_pearls"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "tag": "forge:eggs"
+    }
+  ],
+  "aspects": [
+    [
+      "alienis",
+      16
+    ],
+    [
+      "iter",
+      16
+    ],
+    [
+      "corpus",
+      16
+    ]
+  ],
+  "instability": 6,
+  "result": {
+    "trait": "enderheart"
+  }
+}

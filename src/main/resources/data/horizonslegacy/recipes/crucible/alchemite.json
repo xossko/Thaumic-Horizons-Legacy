@@ -1,0 +1,18 @@
+{
+  "type": "thaumiclegacy:crucible",
+  "research": "alchemite",
+  "catalyst": [
+    {
+      "item": "minecraft:tnt"
+    }
+  ],
+  "aspects": {
+    "potentia": 4,
+    "vitreus": 4,
+    "permutatio": 4
+  },
+  "result": {
+    "item": "horizonslegacy:alchemite",
+    "count": 1
+  }
+}

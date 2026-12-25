@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "horizonslegacy:block/node_monitor"
+    },
+    "facing=down": {
+      "model": "horizonslegacy:block/node_monitor",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "horizonslegacy:block/node_monitor",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "horizonslegacy:block/node_monitor",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "horizonslegacy:block/node_monitor",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east": {
+      "model": "horizonslegacy:block/node_monitor",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

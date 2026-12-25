@@ -1,0 +1,48 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "soulExtractor",
+  "central": [
+    {
+      "item": "minecraft:hopper"
+    }
+  ],
+  "components": [
+    {
+      "tag": "thaumiclegacy:amber"
+    },
+    {
+      "item": "thaumiclegacy:enchanted_fabric"
+    },
+    {
+      "item": "minecraft:piston"
+    },
+    {
+      "tag": "thaumiclegacy:amber"
+    },
+    {
+      "item": "thaumiclegacy:enchanted_fabric"
+    },
+    {
+      "item": "minecraft:piston"
+    }
+  ],
+  "aspects": [
+    [
+      "spiritus",
+      16
+    ],
+    [
+      "machina",
+      8
+    ],
+    [
+      "permutatio",
+      8
+    ]
+  ],
+  "instability": 4,
+  "result": {
+    "item": "horizonslegacy:soul_sieve",
+    "count": 1
+  }
+}

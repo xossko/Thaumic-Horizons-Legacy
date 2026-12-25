@@ -1,0 +1,44 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "focusAnimation",
+  "central": [
+    {
+      "item": "horizonslegacy:animated_golem"
+    }
+  ],
+  "components": [
+    {
+      "tag": "forge:dusts/redstone"
+    },
+    {
+      "tag": "forge:dusts/glowstone"
+    },
+    {
+      "tag": "forge:gunpowder"
+    },
+    {
+      "item": "thaumiclegacy:warded_jar"
+    },
+    {
+      "item": "thaumiclegacy:zombie_brain"
+    }
+  ],
+  "aspects": [
+    [
+      "cognitio",
+      8
+    ],
+    [
+      "sensus",
+      8
+    ],
+    [
+      "victus",
+      8
+    ]
+  ],
+  "instability": 3,
+  "data_result": {
+    "golem": "{advanced:1b}"
+  }
+}

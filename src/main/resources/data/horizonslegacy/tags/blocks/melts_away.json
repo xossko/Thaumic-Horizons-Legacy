@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:snow",
+    "#minecraft:leaves",
+    "#minecraft:flowers",
+    "#minecraft:saplings",
+    "#minecraft:crops",
+    "#minecraft:cave_vines",
+    "minecraft:cobweb",
+    "minecraft:vine",
+    "minecraft:sugar_cane",
+    "minecraft:cocoa",
+    "minecraft:glow_lichen",
+    "minecraft:weeping_vines",
+    "minecraft:weeping_vines_plant",
+    "minecraft:twisting_vines",
+    "minecraft:twisting_vines_plant",
+    "minecraft:kelp",
+    "minecraft:kelp_plant",
+    "minecraft:hanging_roots",
+    "minecraft:spore_blossom",
+    "minecraft:big_dripleaf",
+    "minecraft:big_dripleaf_stem",
+    "minecraft:small_dripleaf",
+    "minecraft:moss_carpet",
+    "minecraft:bamboo_sapling",
+    "minecraft:chorus_flower",
+    "minecraft:chorus_plant"
+  ]
+}

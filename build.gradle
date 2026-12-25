@@ -1,0 +1,108 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '[6.0.16,6.2)'
+}
+
+group = 'horizonslegacy'
+version = mod_version
+
+base {
+    archivesName = "horizonslegacy-${minecraft_version}"
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: minecraft_version
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            // Curios' and Thaumic Legacy's mixins carry SRG names: remap them for the development runs
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            // the mod's own mixins: a released jar names their list in its manifest
+            args '-mixin.config', 'mixins.horizonslegacy.json'
+            property 'forge.logging.console.level', 'info'
+            property 'file.encoding', 'UTF-8'
+            property 'sun.stdout.encoding', 'UTF-8'
+            property 'sun.stderr.encoding', 'UTF-8'
+            // your own Thaumcraft 4 jar, whose textures and sounds Thaumic Legacy reads at start-up: in libs/ or -Ptc4Jar=<path>
+            property 'thaumiclegacy.tc4jar', project.findProperty('tc4Jar') ?: file('libs/Thaumcraft-1.7.10-4.2.3.5.jar').path
+            mods {
+                horizonslegacy {
+                    source sourceSets.main
+                }
+            }
+        }
+
+        client {
+        }
+
+        server {
+            args '--nogui'
+        }
+    }
+}
+
+repositories {
+    flatDir { dirs 'libs' }
+    maven {
+        name = 'Curios'
+        url = 'https://maven.theillusivec4.top/'
+        content { includeGroup 'top.theillusivec4.curios' }
+    }
+    maven {
+        name = 'JEI'
+        url = 'https://maven.blamejared.com/'
+        // JEI's runtime jar pulls in net.mezzdev artifacts: without their groups here it does not resolve offline
+        content {
+            includeGroup 'mezz.jei'
+            includeGroup 'net.mezzdev'
+            includeGroup 'net.mezzdev.config'
+        }
+    }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    // Thaumic Legacy's released jar (reobfuscated, in libs/): ForgeGradle maps it back
+    implementation fg.deobf("blank:thaumiclegacy-1.20.1:${tl_version}")
+    compileOnly fg.deobf("top.theillusivec4.curios:curios-forge:${curios_version}:api")
+    runtimeOnly fg.deobf("top.theillusivec4.curios:curios-forge:${curios_version}")
+    compileOnly fg.deobf("mezz.jei:jei-1.20.1-common-api:${jei_version}")
+    compileOnly fg.deobf("mezz.jei:jei-1.20.1-forge-api:${jei_version}")
+    // Jade's jar is already in Mojang's names
+    compileOnly "blank:jade:${jade_version}"
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    def props = [mod_version: mod_version, tl_range: tl_range, tl_floor: (tl_range =~ /^\[([0-9.]+),/)[0][1]]
+    inputs.properties props
+    filesMatching('META-INF/mods.toml') { expand props }
+}
+
+jar {
+    manifest {
+        attributes([
+            'Specification-Title'   : 'horizonslegacy',
+            'Specification-Version' : '1',
+            'Implementation-Title'  : project.name,
+            'Implementation-Version': project.version,
+            'MixinConfigs'          : 'mixins.horizonslegacy.json'
+        ])
+    }
+    from(['LICENSE', 'COPYING', 'NOTICE.md']) { into 'META-INF' }
+}
+jar.finalizedBy('reobfJar')
+
+// a local extension of this build, if there is one
+if (file('local.gradle').exists()) {
+    apply from: 'local.gradle'
+}

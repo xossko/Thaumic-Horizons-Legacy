@@ -1,0 +1,33 @@
+{
+  "type": "thaumiclegacy:arcane",
+  "research": "lensCase",
+  "aspects": {
+    "terra": 10,
+    "ordo": 10,
+    "perditio": 10
+  },
+  "recipe": {
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+      "LGL",
+      "LBL",
+      "LLL"
+    ],
+    "key": {
+      "B": {
+        "item": "thaumiclegacy:bauble_belt"
+      },
+      "L": {
+        "tag": "forge:leather"
+      },
+      "G": {
+        "tag": "forge:ingots/iron"
+      }
+    },
+    "result": {
+      "item": "horizonslegacy:lens_case",
+      "count": 1
+    }
+  }
+}

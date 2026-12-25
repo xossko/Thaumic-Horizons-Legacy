@@ -1,0 +1,15 @@
+{
+  "parent": "horizonslegacy:block/machine",
+  "loader": "forge:composite",
+  "textures": {
+    "particle": "minecraft:block/gold_block"
+  },
+  "children": {
+    "frame": {
+      "parent": "horizonslegacy:block/part/node_monitor_frame"
+    },
+    "screen": {
+      "parent": "horizonslegacy:block/part/node_monitor_screen"
+    }
+  }
+}

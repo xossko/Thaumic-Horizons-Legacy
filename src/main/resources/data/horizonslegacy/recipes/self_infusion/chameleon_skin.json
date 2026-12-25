@@ -1,0 +1,42 @@
+{
+  "type": "horizonslegacy:self_infusion",
+  "research": "chameleonSkin",
+  "components": [
+    {
+      "item": "minecraft:spider_eye"
+    },
+    {
+      "tag": "forge:dyes/red"
+    },
+    {
+      "tag": "thaumiclegacy:dyes/blue"
+    },
+    {
+      "tag": "forge:dyes/yellow"
+    },
+    {
+      "tag": "thaumiclegacy:dyes/black"
+    },
+    {
+      "tag": "thaumiclegacy:dyes/white"
+    }
+  ],
+  "aspects": [
+    [
+      "sensus",
+      48
+    ],
+    [
+      "permutatio",
+      32
+    ],
+    [
+      "vacuos",
+      32
+    ]
+  ],
+  "instability": 7,
+  "result": {
+    "trait": "chameleon_skin"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "thaumiclegacy:arcane",
+  "research": "cowInfusion",
+  "aspects": {
+    "aqua": 1
+  },
+  "recipe": {
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
+      {
+        "item": "horizonslegacy:chocolate_milk_bucket"
+      },
+      {
+        "item": "minecraft:wheat"
+      }
+    ],
+    "result": {
+      "item": "horizonslegacy:chocolate_ice_cream",
+      "count": 1
+    }
+  }
+}

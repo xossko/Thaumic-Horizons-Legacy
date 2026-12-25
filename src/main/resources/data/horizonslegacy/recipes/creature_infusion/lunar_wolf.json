@@ -1,0 +1,40 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "dogInfusion",
+  "subject": {
+    "entity": "minecraft:wolf"
+  },
+  "components": [
+    {
+      "tag": "thaumiclegacy:salis_mundus"
+    },
+    {
+      "item": "thaumiclegacy:mirrored_glass"
+    },
+    {
+      "tag": "thaumiclegacy:salis_mundus"
+    }
+  ],
+  "aspects": [
+    [
+      "lux",
+      8
+    ],
+    [
+      "vacuos",
+      8
+    ],
+    [
+      "praecantatio",
+      16
+    ],
+    [
+      "permutatio",
+      4
+    ]
+  ],
+  "instability": 4,
+  "result": {
+    "entity": "horizonslegacy:lunar_wolf"
+  }
+}

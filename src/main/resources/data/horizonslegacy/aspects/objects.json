@@ -1,0 +1,414 @@
+{
+  "objects": [
+    {
+      "item": "horizonslegacy:incubated_egg",
+      "aspects": {
+        "limus": 2,
+        "victus": 2,
+        "bestia": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:focus_illumination",
+      "aspects": {
+        "lux": 5,
+        "potentia": 5
+      }
+    },
+    {
+      "item": "horizonslegacy:warded_syringe",
+      "aspects": {
+        "vitreus": 1,
+        "metallum": 1
+      }
+    },
+    {
+      "item": "horizonslegacy:blood_sample",
+      "aspects": {
+        "vitreus": 1,
+        "metallum": 1,
+        "bestia": 1
+      }
+    },
+    {
+      "item": "horizonslegacy:blood_syringe",
+      "aspects": {
+        "vitreus": 1,
+        "metallum": 1,
+        "humanus": 1
+      }
+    },
+    {
+      "item": "horizonslegacy:blood_phial",
+      "aspects": {
+        "vitreus": 1,
+        "metallum": 1,
+        "humanus": 1
+      }
+    },
+    {
+      "item": "horizonslegacy:injection",
+      "aspects": {
+        "vitreus": 1,
+        "metallum": 1,
+        "humanus": 1
+      }
+    },
+    {
+      "item": "horizonslegacy:blast_phial",
+      "aspects": {
+        "vitreus": 1,
+        "metallum": 1,
+        "humanus": 1
+      }
+    },
+    {
+      "item": "horizonslegacy:nutrient_mix",
+      "aspects": {
+        "fames": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:chocolate_bar",
+      "aspects": {
+        "fames": 2,
+        "victus": 1
+      }
+    },
+    {
+      "item": "horizonslegacy:chocolate_ice_cream",
+      "aspects": {
+        "fames": 3,
+        "victus": 1,
+        "gelum": 1
+      }
+    },
+    {
+      "item": "horizonslegacy:chocolate_milk_bucket",
+      "aspects": {
+        "fames": 2,
+        "victus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:tenebrous_egg",
+      "aspects": {
+        "limus": 2,
+        "tenebrae": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:golden_egg",
+      "aspects": {
+        "limus": 2,
+        "lucrum": 1
+      }
+    },
+    {
+      "item": "horizonslegacy:mirrored_amulet",
+      "aspects": {
+        "mortuus": 8,
+        "vacuos": 6,
+        "lucrum": 6,
+        "iter": 6
+      }
+    },
+    {
+      "item": "horizonslegacy:focus_animation",
+      "aspects": {
+        "spiritus": 8,
+        "humanus": 8,
+        "motus": 8,
+        "fabrico": 8
+      }
+    },
+    {
+      "item": "horizonslegacy:void_putty",
+      "aspects": {
+        "fabrico": 4,
+        "alienis": 4
+      }
+    },
+    {
+      "item": "horizonslegacy:inert_crystal_wand",
+      "aspects": {
+        "vitreus": 6,
+        "praecantatio": 4
+      }
+    },
+    {
+      "item": "horizonslegacy:unidentifiable_meat",
+      "aspects": {
+        "corpus": 4
+      }
+    },
+    {
+      "item": "horizonslegacy:cooked_unidentifiable_meat",
+      "aspects": {
+        "corpus": 3,
+        "ignis": 1
+      }
+    },
+    {
+      "item": "horizonslegacy:unidentifiable_meat_nugget",
+      "aspects": {
+        "corpus": 1
+      }
+    },
+    {
+      "item": "horizonslegacy:alchemite",
+      "aspects": {
+        "potentia": 4,
+        "perditio": 4,
+        "permutatio": 2,
+        "praecantatio": 2,
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:vat_glass",
+      "aspects": {
+        "machina": 1,
+        "sano": 1
+      }
+    },
+    {
+      "item": "horizonslegacy:vat_casing",
+      "aspects": {
+        "machina": 1,
+        "sano": 1
+      }
+    },
+    {
+      "item": "horizonslegacy:chocolate_block",
+      "aspects": {
+        "fames": 5,
+        "victus": 5
+      }
+    },
+    {
+      "item": "horizonslegacy:soul_beacon",
+      "aspects": {
+        "spiritus": 8,
+        "iter": 8,
+        "vinculum": 8,
+        "lux": 8
+      }
+    },
+    {
+      "item": "horizonslegacy:lump_of_brain",
+      "aspects": {
+        "cognitio": 4,
+        "corpus": 4
+      }
+    },
+    {
+      "item": "horizonslegacy:cloud",
+      "aspects": {
+        "tempestas": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:thundercloud",
+      "aspects": {
+        "tempestas": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:acid_cloud",
+      "aspects": {
+        "tempestas": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:tumorous_cloud",
+      "aspects": {
+        "tempestas": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:spore_cloud",
+      "aspects": {
+        "tempestas": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:planar_boundary",
+      "aspects": {
+        "vacuos": 4,
+        "vinculum": 4
+      }
+    },
+    {
+      "item": "horizonslegacy:dust_block",
+      "aspects": {
+        "perditio": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:eye_cluster",
+      "aspects": {
+        "sensus": 2,
+        "bestia": 1
+      }
+    },
+    {
+      "item": "horizonslegacy:bone_mass",
+      "aspects": {
+        "mortuus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:lump_of_flesh",
+      "aspects": {
+        "corpus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:white_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:orange_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:magenta_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:light_blue_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:yellow_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:lime_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:pink_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:gray_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:light_gray_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:cyan_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:purple_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:blue_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:brown_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:green_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:red_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:black_crystal",
+      "aspects": {
+        "vitreus": 2
+      }
+    },
+    {
+      "item": "horizonslegacy:deep_crystal",
+      "aspects": {
+        "vitreus": 2,
+        "lux": 2,
+        "permutatio": 1
+      }
+    },
+    {
+      "item": "horizonslegacy:planar_vortex",
+      "aspects": {
+        "auram": 16,
+        "vacuos": 16
+      }
+    },
+    {
+      "item": "horizonslegacy:primordial_fossil",
+      "aspects": {
+        "alienis": 8,
+        "mortuus": 4
+      }
+    },
+    {
+      "item": "horizonslegacy:planar_portal",
+      "aspects": {
+        "iter": 4,
+        "vacuos": 4
+      }
+    },
+    {
+      "item": "horizonslegacy:metal_spike",
+      "aspects": {
+        "telum": 3,
+        "metallum": 3
+      }
+    },
+    {
+      "item": "horizonslegacy:wooden_spike",
+      "aspects": {
+        "telum": 3,
+        "arbor": 3
+      }
+    },
+    {
+      "item": "horizonslegacy:tooth_spike",
+      "aspects": {
+        "telum": 3,
+        "bestia": 3
+      }
+    }
+  ]
+}

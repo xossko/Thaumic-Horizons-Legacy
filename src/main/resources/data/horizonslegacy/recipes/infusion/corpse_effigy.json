@@ -1,0 +1,50 @@
+{
+  "type": "thaumiclegacy:infusion",
+  "research": "cloneVillager",
+  "central": [
+    {
+      "item": "thaumiclegacy:zombie_brain"
+    }
+  ],
+  "components": [
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "tag": "forge:bones"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "tag": "forge:bones"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "tag": "forge:bones"
+    },
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "tag": "forge:bones"
+    }
+  ],
+  "aspects": [
+    [
+      "fabrico",
+      8
+    ],
+    [
+      "humanus",
+      8
+    ]
+  ],
+  "instability": 3,
+  "result": {
+    "item": "horizonslegacy:corpse_effigy",
+    "count": 1
+  }
+}

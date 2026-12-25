@@ -1,0 +1,35 @@
+{
+  "type": "horizonslegacy:creature_infusion",
+  "research": "cowInfusion",
+  "subject": {
+    "entity": "minecraft:cow"
+  },
+  "components": [
+    {
+      "item": "minecraft:cocoa_beans"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:cocoa_beans"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "aspects": [
+    [
+      "fames",
+      4
+    ],
+    [
+      "permutatio",
+      2
+    ]
+  ],
+  "instability": 2,
+  "result": {
+    "entity": "horizonslegacy:chocolate_cow"
+  }
+}

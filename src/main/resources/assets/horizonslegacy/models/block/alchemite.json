@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "horizonslegacy:block/alchemite_bottom",
+    "side": "horizonslegacy:block/alchemite_side",
+    "top": "horizonslegacy:block/alchemite_top"
+  }
+}
